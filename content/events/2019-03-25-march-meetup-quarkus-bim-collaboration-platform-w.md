@@ -61,7 +61,7 @@ talks:
       \ popular fitness application; using various technologies like JavaScript, node.js,\
       \ Swift and Java."
     hasBio: true
-    photo: https://github.com/eriadam.png
+    photo: /img/765d7e26-2d12-48ee-81b0-03653693c5a2.jpg
     company: bimspot / smino
     jobTitle: Software Architect
     linkedinUrl: http://linkedin.com/in/adameri/

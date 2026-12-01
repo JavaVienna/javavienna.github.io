@@ -37,7 +37,7 @@ talks:
       \ und Cloud Computing, wobei neben Design- und Architekturfragen insbesondere\
       \ die Real-Life-Aspekte im Fokus seiner Betrachtung stehen."
     hasBio: true
-    photo: https://github.com/mobileLarson.png
+    photo: /img/b2e191d8-86ab-416c-a407-392164a76410.jpg
     company: OpenKnowledge GmbH
     jobTitle: CIO New Technologies
     linkedinUrl: https://www.linkedin.com/in/lars-roewekamp/
@@ -83,7 +83,7 @@ talks:
       \ the world, delivering presentations, training courses and workshops. For more\
       \ details please check his website http://www.ionutbalosin.com"
     hasBio: true
-    photo: https://github.com/ionutbalosin.png
+    photo: /img/ec69a663-59ed-4c08-b779-8ed789450d2d.jpg
     company: Raiffeisen Bank International AG
     jobTitle: Software Architect
     linkedinUrl: https://www.linkedin.com/in/ionutbalosin/

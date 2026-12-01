@@ -31,7 +31,7 @@ talks:
 
       Michael is dedicated to creating environments where IT professionals can thrive and produce their best work. Connect with him to explore innovative approaches to driving progress in software development and operations.
     hasBio: true
-    photo: https://github.com/mriedmann.png
+    photo: /img/10c9bff7-9bfe-4242-9de1-a9c2b3255448.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/mriedmann/
@@ -81,7 +81,7 @@ talks:
       \ (2008) JavaServer Faces 2.0: The Complete Reference (2010) and Hudson Continuous\
       \ Integration In Practice (2013)."
     hasBio: true
-    photo: https://github.com/edburns.png
+    photo: /img/903382bf-1613-4a15-b628-a90d75ef4643.jpg
     company: Microsoft
     jobTitle: Principal Architect for Java
     linkedinUrl: https://www.linkedin.com/in/edburns/
@@ -99,7 +99,7 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -107,7 +107,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 - companyName: TU Wien

@@ -4,7 +4,7 @@ id: 75
 title: Matti Tahvonen
 name: Matti Tahvonen
 slug: matti-tahvonen
-photo: https://github.com/mstahv.png
+photo: /img/f62db3d9-2fe6-43e5-845a-05c023e7c551.jpg
 company: Vaadin
 jobTitle: Senior Vaadin Expert
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Vaadin 10 Roadshow" + "Running Vaadin 10 on Play!Framework"'
   eventSlug: 2018-09-17-vaadin-10-roadshow-running-vaadin-10-on-play-fram
   dateDisplay: "Sep 17, 2018 at 18:00"
+  dateDay: 17
+  dateMonth: SEP
+  dateYear: 2018
   durationMinutes: 45
 career:
 - company: Vaadin

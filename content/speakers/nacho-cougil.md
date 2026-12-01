@@ -4,7 +4,7 @@ id: 6
 title: Nacho Cougil
 name: Nacho Cougil
 slug: nacho-cougil
-photo: https://github.com/icougil.png
+photo: /img/8a3f7d9d-1062-4073-9600-42026e14644c.jpg
 company: dynatrace
 jobTitle: Team Lead
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     boot)"'
   eventSlug: 2025-06-02-openrewrite-in-a-nutshell-how-john-started-to-lik
   dateDisplay: "Jun 2, 2025 at 18:00"
+  dateDay: 2
+  dateMonth: JUN
+  dateYear: 2025
   durationMinutes: 60
 career:
 - company: dynatrace

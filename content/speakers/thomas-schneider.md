@@ -19,6 +19,9 @@ talks:
     testing
   eventSlug: 2015-12-14-netrexx-human-oriented-language-for-the-jvm-perfc
   dateDisplay: "Dec 14, 2015 at 18:15"
+  dateDay: 14
+  dateMonth: DEC
+  dateYear: 2015
   durationMinutes: 45
 career: []
 ---

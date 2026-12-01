@@ -4,7 +4,7 @@ id: 25
 title: Hans-Peter Grahsl
 name: Hans-Peter Grahsl
 slug: hans-peter-grahsl
-photo: https://github.com/hpgrahsl.png
+photo: /img/0cd770f5-a26b-41c0-bd42-4d15aaafd5d1.jpg
 company: Decodable
 jobTitle: Staff Developer Advocate
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     \ data"
   eventSlug: 2024-06-03-cdc-w-debezium-privacy-leaks-beyond-the-class-lev
   dateDisplay: "Jun 3, 2024 at 18:00"
+  dateDay: 3
+  dateMonth: JUN
+  dateYear: 2024
   durationMinutes: 45
 career:
 - company: Decodable

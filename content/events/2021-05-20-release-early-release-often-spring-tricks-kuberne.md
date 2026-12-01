@@ -59,7 +59,7 @@ talks:
       \ 8 und Java SE 11. In seiner Freizeit lernt er gern neues über Java, schreibt\
       \ für seinen Blog oder beschäftigt sich mit einem seiner vielen Pet-Projekte."
     hasBio: true
-    photo: https://github.com/asgarov1.png
+    photo: /img/12860bb0-db67-4519-a09d-11b1bb755ca8.jpg
     company: null
     jobTitle: null
     linkedinUrl: null
@@ -92,7 +92,7 @@ talks:
       macht er öffentlich und sind auf seiner Webseite ( https://wolfisberg.dev/ )
       zu finden.
     hasBio: true
-    photo: https://github.com/SirCremefresh.png
+    photo: /img/a49839f0-205d-4f42-81b7-d1bbc55ce238.jpg
     company: null
     jobTitle: null
     linkedinUrl: null

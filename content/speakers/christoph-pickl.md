@@ -18,6 +18,9 @@ talks:
   eventTitle: Intro to Kotlin + JUnit 5
   eventSlug: 2016-10-10-intro-to-kotlin-junit-5
   dateDisplay: "Oct 10, 2016 at 18:15"
+  dateDay: 10
+  dateMonth: OCT
+  dateYear: 2016
   durationMinutes: 45
 career: []
 ---

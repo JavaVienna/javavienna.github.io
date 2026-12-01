@@ -4,7 +4,7 @@ id: 1
 title: Vadym Kazulkin
 name: Vadym Kazulkin
 slug: vadym-kazulkin
-photo: https://github.com/Vadym79.png
+photo: /img/14e6d825-35f1-41fe-9624-0671f96e0cb5.jpg
 company: ip.labs GmbH
 jobTitle: Head Of Development
 talkCount: 2
@@ -18,11 +18,17 @@ talks:
   eventTitle: High Performance Spring Boot 3 on AWS Lambda
   eventSlug: 2025-06-16-high-performance-spring-boot-3-on-aws-lambda
   dateDisplay: "Jun 16, 2025 at 16:00"
+  dateDay: 16
+  dateMonth: JUN
+  dateYear: 2025
   durationMinutes: 45
 - title: "How to develop, run and optimize Spring Boot 3 application on AWS Lambda"
   eventTitle: High Performance Spring Boot 3 on AWS Lambda
   eventSlug: 2025-06-16-high-performance-spring-boot-3-on-aws-lambda
   dateDisplay: "Jun 16, 2025 at 16:00"
+  dateDay: 16
+  dateMonth: JUN
+  dateYear: 2025
   durationMinutes: 45
 career:
 - company: ip.labs GmbH

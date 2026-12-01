@@ -35,7 +35,7 @@ talks:
       \ cloud video encoding with FFmpeg. In his off hours, he's bouldering or in\
       \ the mountains."
     hasBio: true
-    photo: https://github.com/ReneThu.png
+    photo: /img/b1ce8919-5ea9-43ee-afb3-073bbc2c2828.jpg
     company: dynatrace
     jobTitle: Software Developer
     linkedinUrl: https://www.linkedin.com/in/marco-sussitz-639315172/
@@ -95,7 +95,7 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH

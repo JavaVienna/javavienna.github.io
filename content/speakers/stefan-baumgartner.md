@@ -4,7 +4,7 @@ id: 55
 title: Stefan Baumgartner
 name: Stefan Baumgartner
 slug: stefan-baumgartner
-photo: https://github.com/ddprrt.png
+photo: /img/724f2e96-8430-47a4-9fb9-367621f7c2b5.jpg
 company: dynatrace
 jobTitle: Senior Product Architect
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: "May meetup: faster JVM start-up techniques + Rust for Java developers"
   eventSlug: 2022-05-30-may-meetup-faster-jvm-start-up-techniques-rust-fo
   dateDisplay: "May 30, 2022 at 18:00"
+  dateDay: 30
+  dateMonth: MAY
+  dateYear: 2022
   durationMinutes: 45
 career:
 - company: dynatrace

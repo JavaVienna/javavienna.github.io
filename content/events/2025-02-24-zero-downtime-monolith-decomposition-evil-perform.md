@@ -32,7 +32,7 @@ talks:
       \ to create reliable and efficient solutions. When he's not coding, you'll probably\
       \ find him tinkering with new technologies or working on a side project."
     hasBio: true
-    photo: https://github.com/jakob-fiegerl.png
+    photo: /img/caef3f31-1c8f-43da-8e72-c69130bd914a.jpg
     company: bitpanda
     jobTitle: Lead Engineer
     linkedinUrl: https://www.linkedin.com/in/jfiegerl/
@@ -66,7 +66,7 @@ talks:
       \ tinkers with performance testing & engineering, helps at the Java Meetup Vienna\
       \ & DevFest Vienna and never spend enough time on the bicycle."
     hasBio: true
-    photo: https://github.com/sgoeschl.png
+    photo: /img/b9768a4f-ace5-41fe-98a9-d9019c7f9bae.jpg
     company: ASCIIFISH Software Consulting GmbH
     jobTitle: Senile Software Engineer
     linkedinUrl: https://www.linkedin.com/in/siegfried-goeschl-0410432/
@@ -92,7 +92,7 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -100,7 +100,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 - companyName: TU Wien

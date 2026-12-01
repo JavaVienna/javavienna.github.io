@@ -33,7 +33,7 @@ talks:
       \ 2020 he works as full time Hibernate developer at Red Hat. His main interests\
       \ are in distributed systems, database technologies and everything Java/JVM-related."
     hasBio: true
-    photo: https://github.com/beikov.png
+    photo: /img/e7ad5ef6-e1e6-46b4-b022-21873527efc9.jpg
     company: Red Hat
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/christian-beikov/
@@ -85,7 +85,7 @@ talks:
       \ attracted attention from multiple teams at companies like X (formerly Twitter),\
       \ OracleLabs, Azul, IBM, and more."
     hasBio: true
-    photo: https://github.com/ionutbalosin.png
+    photo: /img/ec69a663-59ed-4c08-b779-8ed789450d2d.jpg
     company: Raiffeisen Bank International AG
     jobTitle: Software Architect
     linkedinUrl: https://www.linkedin.com/in/ionutbalosin/
@@ -107,11 +107,11 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: OpenForce GmbH
-  logo: https://openforce.com/assets/Uploads/openFORCE-v2.svg
+  logo: /img/fc58b2b6-e966-45f3-8bc4-31339746bfae.svg
   level: Gold
   websiteUrl: https://openforce.com/
 - companyName: Posedio GmbH

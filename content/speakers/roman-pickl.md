@@ -18,6 +18,9 @@ talks:
   eventTitle: Continuous Code Quality with the SonarEcosystem + List<­MiniTalk>­
   eventSlug: 2017-04-03-continuous-code-quality-with-the-sonarecosystem-l
   dateDisplay: "Apr 3, 2017 at 18:15"
+  dateDay: 3
+  dateMonth: APR
+  dateYear: 2017
   durationMinutes: 45
 career:
 - company: Fluidtime Data Services GmbH

@@ -41,7 +41,7 @@ talks:
       \ bei Vaadin und unterstützt Kunden, maßgeschneiderte Webanwendungen zu entwickeln.\
       \ Nebenher ist er zudem auf verschiedenen Events in und mit der Community aktiv."
     hasBio: true
-    photo: https://github.com/SebastianKuehnau.png
+    photo: /img/e7e975b6-fb5d-4e4a-9d23-dd37a52cae1b.jpg
     company: Vaadin
     jobTitle: Senior Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/sebastian-kuehnau-2b733b13/
@@ -76,7 +76,7 @@ talks:
       \ times a month. Haoyi professionally built distributed backend systems, programming\
       \ languages, high-performance web applications, and much more."
     hasBio: true
-    photo: https://github.com/lihaoyi.png
+    photo: /img/843d433c-b34b-4b68-84b5-b8c919443ab1.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/haoyi-li-3b3291182/
@@ -90,7 +90,7 @@ talks:
     title: Slides
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -98,7 +98,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 - companyName: TU Wien

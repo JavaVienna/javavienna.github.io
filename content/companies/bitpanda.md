@@ -4,7 +4,7 @@ id: 4
 title: bitpanda
 name: bitpanda
 slug: bitpanda
-logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
 hasLogo: true
 websiteUrl: https://bitpanda.com
 isCurrentSponsor: false

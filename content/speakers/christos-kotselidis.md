@@ -18,6 +18,9 @@ talks:
   eventTitle: "\"TornadoVM: GPU Accelerated Java\" +\"Drive your UI with AI\""
   eventSlug: 2026-12-03-tornadovm-gpu-accelerated-java-drive-your-ui-with
   dateDisplay: "Dec 3, 2026 at 18:00"
+  dateDay: 3
+  dateMonth: DEC
+  dateYear: 2026
   durationMinutes: 60
 career: []
 ---

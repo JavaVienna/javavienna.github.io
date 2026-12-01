@@ -23,7 +23,7 @@ talks:
     slug: kilian-schroder
     bio: Keycloak and Quarkus expert.
     hasBio: true
-    photo: https://github.com/kilianschroed.png
+    photo: /img/51b8e70a-c1e1-4567-a017-53134e189ca8.png
     company: OpenForce GmbH
     jobTitle: Software Architect
     linkedinUrl: https://www.linkedin.com/in/kilian-schr%C3%B6der/

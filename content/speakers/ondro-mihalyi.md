@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Building your own lock" + "AI-Driven Development Meets Jakarta EE"'
   eventSlug: 2026-03-09-building-your-own-lock-ai-driven-development-meet
   dateDisplay: "Mar 9, 2026 at 18:00"
+  dateDay: 9
+  dateMonth: MAR
+  dateYear: 2026
   durationMinutes: 60
 career: []
 ---

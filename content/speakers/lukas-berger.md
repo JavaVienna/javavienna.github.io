@@ -19,6 +19,9 @@ talks:
     turn?"'
   eventSlug: 2024-11-11-everything-openapi-api-first-revisited-where-did
   dateDisplay: "Nov 11, 2024 at 18:00"
+  dateDay: 11
+  dateMonth: NOV
+  dateYear: 2024
   durationMinutes: 45
 career: []
 ---

@@ -23,7 +23,7 @@ talks:
     slug: kirk-pepperdine
     bio: Java performance expert and JVM tuning specialist.
     hasBio: true
-    photo: https://github.com/kcpeppe.png
+    photo: /img/799d6e20-7c13-4292-8dd3-18780cd95205.jpg
     company: Microsoft
     jobTitle: Principal Engineer
     linkedinUrl: https://www.linkedin.com/in/kirk-pepperdine/
@@ -52,7 +52,7 @@ talks:
       \ 2020 he works as full time Hibernate developer at Red Hat. His main interests\
       \ are in distributed systems, database technologies and everything Java/JVM-related."
     hasBio: true
-    photo: https://github.com/beikov.png
+    photo: /img/e7ad5ef6-e1e6-46b4-b022-21873527efc9.jpg
     company: Red Hat
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/christian-beikov/

@@ -18,6 +18,9 @@ talks:
   eventTitle: "\"Spring AI\" (Dajena Drinic) + \"CSI: Observability\" (Andreas Grabner)"
   eventSlug: 2025-12-01-spring-ai-dajena-drinic-csi-observability-andreas
   dateDisplay: "Dec 1, 2025 at 18:00"
+  dateDay: 1
+  dateMonth: DEC
+  dateYear: 2025
   durationMinutes: 60
 career: []
 ---

@@ -55,7 +55,7 @@ talks:
       \ organizing team of Linuxwochen Austria/Vienna and Member of the JSUG for several\
       \ years."
     hasBio: true
-    photo: https://github.com/daja77.png
+    photo: /img/8da4bda0-2066-480e-8ed1-72847b9df220.jpg
     company: Research Industrial Systems Engineering (RISE)
     jobTitle: Senior Java Developer
     linkedinUrl: https://www.linkedin.com/in/daniel-jahre-b19013b/

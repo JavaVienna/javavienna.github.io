@@ -27,7 +27,7 @@ talks:
     slug: philipp-seifert-kehrer
     bio: Full-stack developer and microservices architect.
     hasBio: true
-    photo: https://github.com/original-flipster69.png
+    photo: /img/d3960c9b-07d1-4aba-94a1-c7c40d9e7b31.png
     company: Posedio GmbH
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/philipp-seifert-kehrer-645833182/
@@ -87,7 +87,7 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -95,7 +95,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 - companyName: TU Wien

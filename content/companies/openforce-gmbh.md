@@ -4,7 +4,7 @@ id: 8
 title: OpenForce GmbH
 name: OpenForce GmbH
 slug: openforce-gmbh
-logo: https://openforce.com/assets/Uploads/openFORCE-v2.svg
+logo: /img/fc58b2b6-e966-45f3-8bc4-31339746bfae.svg
 hasLogo: true
 websiteUrl: https://openforce.com/
 isCurrentSponsor: false

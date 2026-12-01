@@ -18,6 +18,9 @@ talks:
   eventTitle: "Se7en deadly deployment sins + Smart Cloud Load Balancing [with #BEER]"
   eventSlug: 2015-10-12-se7en-deadly-deployment-sins-smart-cloud-load-bal
   dateDisplay: "Oct 12, 2015 at 18:30"
+  dateDay: 12
+  dateMonth: OCT
+  dateYear: 2015
   durationMinutes: 45
 career:
 - company: Red Hat

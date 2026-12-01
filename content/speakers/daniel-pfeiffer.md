@@ -18,11 +18,17 @@ talks:
   eventTitle: Intro Akka-Streams; AsciiDoc+PDF; Event-Sourcing w/ Play! & Akka
   eventSlug: 2018-02-26-intro-akka-streams-asciidoc-pdf-event-sourcing-w
   dateDisplay: "Feb 26, 2018 at 18:00"
+  dateDay: 26
+  dateMonth: FEB
+  dateYear: 2018
   durationMinutes: 30
 - title: Event Sourcing using Akka on AWS
   eventTitle: Event Sourcing using Akka on AWS + source dependencies with Maven and
   eventSlug: 2017-05-08-event-sourcing-using-akka-on-aws-source-dependenc
   dateDisplay: "May 8, 2017 at 18:15"
+  dateDay: 8
+  dateMonth: MAY
+  dateYear: 2017
   durationMinutes: 45
 career:
 - company: Radancy

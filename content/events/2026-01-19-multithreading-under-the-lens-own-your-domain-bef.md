@@ -51,7 +51,7 @@ talks:
       \ or reading the spec longer than he should. Before Dynatrace, he worked on\
       \ cloud video encoding with FFmpeg. Off hours he's bouldering or in the mountains."
     hasBio: true
-    photo: https://github.com/ReneThu.png
+    photo: /img/b1ce8919-5ea9-43ee-afb3-073bbc2c2828.jpg
     company: dynatrace
     jobTitle: Software Developer
     linkedinUrl: https://www.linkedin.com/in/marco-sussitz-639315172/
@@ -114,7 +114,7 @@ talks:
       \ problem-solving. Outside of work, he loves spoiling his cats and carrying\
       \ his baby-daughter around town."
     hasBio: true
-    photo: https://github.com/original-flipster69.png
+    photo: /img/d3960c9b-07d1-4aba-94a1-c7c40d9e7b31.png
     company: Posedio GmbH
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/philipp-seifert-kehrer-645833182/
@@ -128,7 +128,7 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH

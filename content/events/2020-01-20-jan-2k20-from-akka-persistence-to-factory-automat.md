@@ -37,7 +37,7 @@ talks:
       \ rer. nat. in particle physics from TU München and has worked in the space\
       \ industry for several years."
     hasBio: true
-    photo: https://github.com/rkuhn.png
+    photo: /img/ad48b61c-57d9-4afd-bac5-1f771465efe4.jpg
     company: Actyx AG
     jobTitle: CTO and co-founder
     linkedinUrl: https://www.linkedin.com/in/roland-kuhn-17828a57/

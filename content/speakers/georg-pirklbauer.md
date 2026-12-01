@@ -4,7 +4,7 @@ id: 3
 title: Georg Pirklbauer
 name: Georg Pirklbauer
 slug: georg-pirklbauer
-photo: https://media.licdn.com/dms/image/v2/C5603AQFVFZZsH4zC5w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1597943810151?e=1755734400&v=beta&t=y5yxg1XAr0UDePKWMhmsLeMnoTwiN86KFCV2PfmFhh0
+photo: /img/8af4d6a7-a2ba-46ac-8af0-3cc7a3e3233b.jpg
 company: dynatrace
 jobTitle: Senior Software Engineer
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Microservice comm. done right" & "Modern observability w/ OpenTelemetry"'
   eventSlug: 2023-06-26-microservice-comm-done-right-modern-observability
   dateDisplay: "Jun 26, 2023 at 18:00"
+  dateDay: 26
+  dateMonth: JUN
+  dateYear: 2023
   durationMinutes: 45
 career:
 - company: dynatrace

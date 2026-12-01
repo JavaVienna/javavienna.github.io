@@ -4,7 +4,7 @@ id: 15
 title: Ed Burns
 name: Ed Burns
 slug: ed-burns
-photo: https://github.com/edburns.png
+photo: /img/903382bf-1613-4a15-b628-a90d75ef4643.jpg
 company: Microsoft
 jobTitle: Principal Architect for Java
 talkCount: 5
@@ -19,26 +19,41 @@ talks:
     IDE"'
   eventSlug: 2025-03-17-from-zero-to-hero-keycloak-as-your-baas-trustwort
   dateDisplay: "Mar 17, 2025 at 18:00"
+  dateDay: 17
+  dateMonth: MAR
+  dateYear: 2025
   durationMinutes: 45
 - title: Prepare for Jakarta EE11
   eventTitle: Jakarta EE 11 & Intelligent Apps in Java & Developer Career Masterplan
   eventSlug: 2024-04-17-jakarta-ee-11-intelligent-apps-in-java-developer
   dateDisplay: "Apr 17, 2024 at 18:00"
+  dateDay: 17
+  dateMonth: APR
+  dateYear: 2024
   durationMinutes: 45
 - title: AI Talk
   eventTitle: Jakarta EE 11 & Intelligent Apps in Java & Developer Career Masterplan
   eventSlug: 2024-04-17-jakarta-ee-11-intelligent-apps-in-java-developer
   dateDisplay: "Apr 17, 2024 at 18:00"
+  dateDay: 17
+  dateMonth: APR
+  dateYear: 2024
   durationMinutes: 45
 - title: Developer Career Masterplan
   eventTitle: Jakarta EE 11 & Intelligent Apps in Java & Developer Career Masterplan
   eventSlug: 2024-04-17-jakarta-ee-11-intelligent-apps-in-java-developer
   dateDisplay: "Apr 17, 2024 at 18:00"
+  dateDay: 17
+  dateMonth: APR
+  dateYear: 2024
   durationMinutes: 45
 - title: Java/JakartaEE @ Azure
   eventTitle: Hibernate 6 + Java/JakartaEE @ Azure
   eventSlug: 2022-03-28-hibernate-6-java-jakartaee-azure
   dateDisplay: "Mar 28, 2022 at 18:00"
+  dateDay: 28
+  dateMonth: MAR
+  dateYear: 2022
   durationMinutes: 45
 career:
 - company: Microsoft

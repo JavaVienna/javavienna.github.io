@@ -18,6 +18,9 @@ talks:
   eventTitle: Lightweight Feature Envs w/ Spring Cloud & K8s + Apache Freemarker
   eventSlug: 2019-11-25-lightweight-feature-envs-w-spring-cloud-k8s-apach
   dateDisplay: "Nov 25, 2019 at 18:00"
+  dateDay: 25
+  dateMonth: NOV
+  dateYear: 2019
   durationMinutes: 45
 career: []
 ---

@@ -30,7 +30,7 @@ talks:
       working with CQRS and event sourcing by using the Axon framework. He has a passion
       for writing clean and efficient code and enjoys solving complex problems.
     hasBio: true
-    photo: https://github.com/andreasgrill.png
+    photo: /img/6ca15a20-1f37-44da-9004-d6dabcfd8080.png
     company: OpenForce GmbH
     jobTitle: Software Engineer & Architect
     linkedinUrl: https://www.linkedin.com/in/andreas-grill/
@@ -44,7 +44,7 @@ talks:
       \ company specializing in IT solutions and services, with a keen interest in\
       \ event-based architectures and programming in Java, Scala and Kotlin."
     hasBio: true
-    photo: https://github.com/nano4711.png
+    photo: /img/c181c81b-5e5c-4e6f-862b-11568f28cf8c.jpg
     company: OpenForce GmbH
     jobTitle: Founder & Owner
     linkedinUrl: https://www.linkedin.com/in/gerhardhipfinger/
@@ -90,7 +90,7 @@ talks:
       \ endeavor. In his private life, Philipp enjoys spoiling his cats and he still\
       \ mourns the day that Monoliths became uncool."
     hasBio: true
-    photo: https://github.com/original-flipster69.png
+    photo: /img/d3960c9b-07d1-4aba-94a1-c7c40d9e7b31.png
     company: Posedio GmbH
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/philipp-seifert-kehrer-645833182/

@@ -18,6 +18,9 @@ talks:
   eventTitle: "Juni Meetup: Spring Boot + One VM to rule them all (JSUG #71)"
   eventSlug: 2015-06-08-juni-meetup-spring-boot-one-vm-to-rule-them-all-j
   dateDisplay: "Jun 8, 2015 at 18:15"
+  dateDay: 8
+  dateMonth: JUN
+  dateYear: 2015
   durationMinutes: 45
 career:
 - company: Oracle

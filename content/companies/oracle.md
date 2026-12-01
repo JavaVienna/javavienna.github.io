@@ -4,7 +4,7 @@ id: 9
 title: Oracle
 name: Oracle
 slug: oracle
-logo: https://upload.wikimedia.org/wikipedia/commons/c/c3/Oracle_Logo.svg
+logo: /img/2ec591f8-ee8a-4897-98a0-e0eb220ae059.svg
 hasLogo: true
 websiteUrl: https://oracle.com
 isCurrentSponsor: false

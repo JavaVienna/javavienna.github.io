@@ -40,7 +40,7 @@ talks:
       \ His main interests are around distributed systems, database technologies and\
       \ everything Java/JVM-related."
     hasBio: true
-    photo: https://github.com/beikov.png
+    photo: /img/e7ad5ef6-e1e6-46b4-b022-21873527efc9.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/christian-beikov/
@@ -76,7 +76,7 @@ talks:
       \ his company, consulting work, Open Source software development and family\
       \ he helps at the Java Vienna Meetup and organizing the next DevFest in Vienna."
     hasBio: true
-    photo: https://github.com/sgoeschl.png
+    photo: /img/b9768a4f-ace5-41fe-98a9-d9019c7f9bae.jpg
     company: ASCIIFISH Software Consulting GmbH
     jobTitle: Senile Software Engineer
     linkedinUrl: https://www.linkedin.com/in/siegfried-goeschl-0410432/

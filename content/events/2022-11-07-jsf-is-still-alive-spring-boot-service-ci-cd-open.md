@@ -31,7 +31,7 @@ talks:
       \ ...), and supported Developers and teams. He is also working around Web Application\
       \ Security using OAuth2, OpenId Connect, and JWT."
     hasBio: true
-    photo: https://github.com/rdebusscher.png
+    photo: /img/7335f857-d69e-4844-90f1-11d5b0e88d6d.jpg
     company: MicroStream/EclipseStore
     jobTitle: Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/rudy-de-busscher-71480036/
@@ -63,7 +63,7 @@ talks:
     bio: Stefan Zaufl hat Visual Computing auf der TU-Wien studiert. Seit 2017 implementiert
       er Microservices für die Kunden des IBM Client Innovation Centers in Wien.
     hasBio: true
-    photo: https://github.com/StefanZaufl.png
+    photo: /img/4e5f7ad1-7537-4768-8456-cf7a63645f1c.png
     company: IBM
     jobTitle: Software Developer
     linkedinUrl: null

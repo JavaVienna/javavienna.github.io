@@ -4,7 +4,7 @@ id: 24
 title: Catherine Easdon
 name: Catherine Easdon
 slug: catherine-easdon
-photo: https://github.com/cattius.png
+photo: /img/f5038c6b-6f7d-40a5-b07d-1de5a2e639c8.png
 company: dynatrace
 jobTitle: Senior Prvacy Engineer & Team Captain
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     \ data"
   eventSlug: 2024-06-03-cdc-w-debezium-privacy-leaks-beyond-the-class-lev
   dateDisplay: "Jun 3, 2024 at 18:00"
+  dateDay: 3
+  dateMonth: JUN
+  dateYear: 2024
   durationMinutes: 45
 career:
 - company: dynatrace

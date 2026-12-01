@@ -4,7 +4,7 @@ id: 72
 title: Adam Eri
 name: Adam Eri
 slug: adam-eri
-photo: https://github.com/eriadam.png
+photo: /img/765d7e26-2d12-48ee-81b0-03653693c5a2.jpg
 company: bimspot / smino
 jobTitle: Software Architect
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     \ microservices"
   eventSlug: 2019-03-25-march-meetup-quarkus-bim-collaboration-platform-w
   dateDisplay: "Mar 25, 2019 at 18:00"
+  dateDay: 25
+  dateMonth: MAR
+  dateYear: 2019
   durationMinutes: 45
 career:
 - company: bimspot / smino

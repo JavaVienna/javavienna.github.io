@@ -31,7 +31,7 @@ talks:
     bio: "Andrei Dan is the core developer for Crate.io ( https://crate.io/ ), where\
       \ they've built CrateDB, a distributed sql database for machine data."
     hasBio: true
-    photo: https://github.com/andreidan.png
+    photo: /img/171507fd-fec4-41fb-8243-eaa583bac88a.jpg
     company: crate.io
     jobTitle: Core Developer
     linkedinUrl: null
@@ -60,7 +60,7 @@ talks:
     bio: "Marios Trivyzas is a core developer for Crate.io ( https://crate.io/ ),\
       \ where they’ve built CrateDB, a distributed sql database for machine data."
     hasBio: true
-    photo: https://github.com/matriv.png
+    photo: /img/18a85d77-a00d-4f8f-a895-75a53865b587.jpg
     company: crate.io
     jobTitle: Core Developer
     linkedinUrl: https://www.linkedin.com/in/marios-trivyzas-5629b374/

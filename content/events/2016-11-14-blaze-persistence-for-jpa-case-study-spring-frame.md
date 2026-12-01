@@ -32,7 +32,7 @@ talks:
       \ of Sweazer GmbH. His main interests are around distributed systems, database\
       \ technologies and everything Java/JVM-related."
     hasBio: true
-    photo: https://github.com/beikov.png
+    photo: /img/e7ad5ef6-e1e6-46b4-b022-21873527efc9.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/christian-beikov/

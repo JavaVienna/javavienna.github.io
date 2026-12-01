@@ -32,7 +32,7 @@ talks:
       \ and EMEA team lead at Elastic — the company behind the Elastic Stack consisting\
       \ of Elasticsearch, Kibana, Beats, and Logstash."
     hasBio: true
-    photo: https://github.com/xeraa.png
+    photo: /img/16a2d7c6-35d0-49f9-abfd-9ee4fe21fe05.jpg
     company: Elastic
     jobTitle: Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/philippkrenn/

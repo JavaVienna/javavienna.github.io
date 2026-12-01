@@ -19,6 +19,9 @@ talks:
   eventTitle: '"Event-Driven Workflow Orchestration" + "Functional Java"'
   eventSlug: 2026-10-19-event-driven-workflow-orchestration-functional-ja
   dateDisplay: "Oct 19, 2026 at 18:00"
+  dateDay: 19
+  dateMonth: OCT
+  dateYear: 2026
   durationMinutes: 60
 career: []
 ---

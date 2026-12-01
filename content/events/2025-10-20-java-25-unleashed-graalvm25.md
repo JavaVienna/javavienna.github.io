@@ -70,7 +70,7 @@ talks:
       \ doesn't like writing about himself. But he has two lovely dogs, Isis and Gandalf.\
       \ That's interesting, right?"
     hasBio: true
-    photo: https://github.com/gergo-.png
+    photo: /img/7e1771cf-fbac-4bfe-820d-19462d4fb9ba.jpg
     company: Oracle
     jobTitle: Senior Software Engineer
     linkedinUrl: null
@@ -96,7 +96,7 @@ talks:
     title: Native Image layers demo
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -104,7 +104,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 ---

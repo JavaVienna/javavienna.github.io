@@ -35,7 +35,7 @@ talks:
       \ große Refactorings und die Evolution von Programmiersprachen. Gerade hat er\
       \ »Domain-Driven Design kompakt« von Vaughn Vernon ins Deutsche übersetzt."
     hasBio: true
-    photo: https://github.com/hschwentner.png
+    photo: /img/62a1df84-daa0-4b69-86b8-e711a64368b5.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/henningschwentner/

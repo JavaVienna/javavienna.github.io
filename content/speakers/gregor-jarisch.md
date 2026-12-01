@@ -19,6 +19,9 @@ talks:
     Kubernetes"'
   eventSlug: 2023-06-05-e-d-d-i-conversational-ai-middleware-mit-quarkus
   dateDisplay: "Jun 5, 2023 at 18:00"
+  dateDay: 5
+  dateMonth: JUN
+  dateYear: 2023
   durationMinutes: 45
 career:
 - company: Gnowbe

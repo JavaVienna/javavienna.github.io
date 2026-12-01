@@ -32,7 +32,7 @@ talks:
     slug: ionut-balosin
     bio: Software architect specializing in JVM performance and optimization.
     hasBio: true
-    photo: https://github.com/ionutbalosin.png
+    photo: /img/ec69a663-59ed-4c08-b779-8ed789450d2d.jpg
     company: Raiffeisen Bank International AG
     jobTitle: Software Architect
     linkedinUrl: https://www.linkedin.com/in/ionutbalosin/
@@ -71,7 +71,7 @@ talks:
       \ Working Draft podcast. Stefan enjoys Italian food, Belgian beer and British\
       \ vinyl records."
     hasBio: true
-    photo: https://github.com/ddprrt.png
+    photo: /img/724f2e96-8430-47a4-9fb9-367621f7c2b5.jpg
     company: dynatrace
     jobTitle: Senior Product Architect
     linkedinUrl: https://www.linkedin.com/in/stefan-baumgartner-bb621564/

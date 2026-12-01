@@ -63,7 +63,7 @@ talks:
       Middleware products from both technical and people manager point of view. An
       autocratic manager of the best performance testing tool PerfCake.
     hasBio: true
-    photo: https://github.com/marvec.png
+    photo: /img/7694524b-efca-4dd7-b5fd-ecc0d494ef57.jpg
     company: Red Hat
     jobTitle: Middleware Quality Assurance Manager
     linkedinUrl: https://www.linkedin.com/in/marvec/
@@ -77,7 +77,7 @@ talks:
       team with the main focus on performance for over 5 years. He is also one of
       the core developers of the PerfCake performance testing framework.
     hasBio: true
-    photo: https://github.com/pmacik.png
+    photo: /img/d9d7f28a-571c-4489-a36f-2f70ec51bda2.jpg
     company: Red Hat
     jobTitle: Senior QA Engineer
     linkedinUrl: https://www.linkedin.com/in/pmacik/

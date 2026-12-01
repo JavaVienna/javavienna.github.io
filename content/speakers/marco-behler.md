@@ -18,6 +18,9 @@ talks:
   eventTitle: "January Meetup: Spring Boot: AutoConfiguration & Testing"
   eventSlug: 2019-01-21-january-meetup-spring-boot-autoconfiguration-test
   dateDisplay: "Jan 21, 2019 at 18:00"
+  dateDay: 21
+  dateMonth: JAN
+  dateYear: 2019
   durationMinutes: 45
 career:
 - company: Jetbrains

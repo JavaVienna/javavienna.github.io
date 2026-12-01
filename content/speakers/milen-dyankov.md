@@ -4,7 +4,7 @@ id: 44
 title: Milen Dyankov
 name: Milen Dyankov
 slug: milen-dyankov
-photo: https://github.com/azzazzel.png
+photo: /img/ccfc4898-50a9-42f9-9cae-5cc26d2a2083.png
 company: AxonIQ
 jobTitle: VP of Developer Experience
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: '"HATEOAS – Können REST-APIs Geschichten erzählen?" & "Location Transparency"'
   eventSlug: 2023-04-24-hateoas-konnen-rest-apis-geschichten-erzahlen-loc
   dateDisplay: "Apr 24, 2023 at 18:00"
+  dateDay: 24
+  dateMonth: APR
+  dateYear: 2023
   durationMinutes: 45
 career:
 - company: AxonIQ

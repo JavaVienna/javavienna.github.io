@@ -69,7 +69,7 @@ talks:
       \ Driven Design und gut testbare Software! Entdeckt seine Liebe zu SQL über\
       \ JOOQ (wieder)!"
     hasBio: true
-    photo: https://github.com/Kamaruni.png
+    photo: /img/e83c64cc-b13d-4680-b764-b14631e754ce.jpg
     company: Software Craftsmen GmbH & Co KG
     jobTitle: Software Architect
     linkedinUrl: https://www.linkedin.com/in/christophkober/
@@ -83,7 +83,7 @@ talks:
       Data Access Layer und Backend! Java und Spring Ökosystem User der ersten Stunde!
       Hat die Eleganz von SQL nie vergessen!
     hasBio: true
-    photo: https://github.com/KlausUnger.png
+    photo: /img/ba77950e-c995-442f-b7e9-08527849f279.jpg
     company: Software Craftsmen GmbH & Co KG
     jobTitle: CEO
     linkedinUrl: https://www.linkedin.com/in/softwarecraftsmen/

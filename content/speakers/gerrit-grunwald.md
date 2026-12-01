@@ -4,7 +4,7 @@ id: 13
 title: Gerrit Grunwald
 name: Gerrit Grunwald
 slug: gerrit-grunwald
-photo: https://github.com/HanSolo.png
+photo: /img/1dcfde88-a678-4cd1-aaed-9c8a7f4d9e59.png
 company: Azul Systems
 jobTitle: Principal Engineer
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Truffle Meta Compilation in Action"  + "Exploring JVM Memory Management"'
   eventSlug: 2025-04-07-truffle-meta-compilation-in-action-exploring-jvm
   dateDisplay: "Apr 7, 2025 at 18:00"
+  dateDay: 7
+  dateMonth: APR
+  dateYear: 2025
   durationMinutes: 45
 career:
 - company: Azul Systems

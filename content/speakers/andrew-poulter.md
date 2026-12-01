@@ -4,7 +4,7 @@ id: 34
 title: Andrew Poulter
 name: Andrew Poulter
 slug: andrew-poulter
-photo: https://github.com/AJPoulter.png
+photo: /img/b67bef72-b8f2-4fe0-87df-6efed114940c.jpg
 company: dynatrace
 jobTitle: Team Captain & Senior Software Engineer
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     Java @ AWS"'
   eventSlug: 2023-12-04-os-profiling-code-improvements-reasonable-cloud-p
   dateDisplay: "Dec 4, 2023 at 18:00"
+  dateDay: 4
+  dateMonth: DEC
+  dateYear: 2023
   durationMinutes: 45
 career:
 - company: dynatrace

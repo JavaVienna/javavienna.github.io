@@ -22,6 +22,7 @@ layout: main
           {#else}
             <p class="text-sm italic text-slate-400">No talks scheduled yet</p>
           {/if}
+          <div class="mt-3">{#speakerFaces ev=ev site=site /}</div>
         </div>
       </a>
     {/for}

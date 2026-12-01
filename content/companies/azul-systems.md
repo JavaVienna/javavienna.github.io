@@ -4,7 +4,7 @@ id: 11
 title: Azul Systems
 name: Azul Systems
 slug: azul-systems
-logo: https://www.azul.com/wp-content/themes/azul/assets/img/logo.svg
+logo: /img/678ab686-3e9e-439a-8719-61e98a217559.svg
 hasLogo: true
 websiteUrl: https://www.azul.com/
 isCurrentSponsor: false

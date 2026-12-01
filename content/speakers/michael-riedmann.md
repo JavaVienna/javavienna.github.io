@@ -4,7 +4,7 @@ id: 14
 title: Michael Riedmann
 name: Michael Riedmann
 slug: michael-riedmann
-photo: https://github.com/mriedmann.png
+photo: /img/10c9bff7-9bfe-4242-9de1-a9c2b3255448.jpg
 company: cloudflight
 jobTitle: Site Reliability Engineer
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     IDE"'
   eventSlug: 2025-03-17-from-zero-to-hero-keycloak-as-your-baas-trustwort
   dateDisplay: "Mar 17, 2025 at 18:00"
+  dateDay: 17
+  dateMonth: MAR
+  dateYear: 2025
   durationMinutes: 45
 career:
 - company: cloudflight

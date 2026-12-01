@@ -18,6 +18,9 @@ talks:
   eventTitle: "October Meetup: Hazelcast Cloud + ( JPA + JooQ + FlyWay )"
   eventSlug: 2019-10-21-october-meetup-hazelcast-cloud-jpa-jooq-flyway
   dateDisplay: "Oct 21, 2019 at 18:00"
+  dateDay: 21
+  dateMonth: OCT
+  dateYear: 2019
   durationMinutes: 45
 career: []
 ---

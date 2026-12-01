@@ -4,7 +4,7 @@ id: 21
 title: Jakob Durstberger
 name: Jakob Durstberger
 slug: jakob-durstberger
-photo: https://github.com/JDurstberger.png
+photo: /img/e0594be9-6896-446d-b5ee-cd3867a27998.jpg
 company: Ursa Agilis Consulting
 jobTitle: Consulting Software Engineer
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: '"The Beauty of Event Sourcing" + "Axon Framework basics & live coding"'
   eventSlug: 2024-09-30-the-beauty-of-event-sourcing-axon-framework-basic
   dateDisplay: "Sep 30, 2024 at 18:00"
+  dateDay: 30
+  dateMonth: SEP
+  dateYear: 2024
   durationMinutes: 45
 career:
 - company: Ursa Agilis Consulting

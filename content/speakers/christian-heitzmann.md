@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Extend your app securely" & "Parallele Programmierung in Java"'
   eventSlug: 2024-03-11-extend-your-app-securely-parallele-programmierung
   dateDisplay: "Mar 11, 2024 at 18:00"
+  dateDay: 11
+  dateMonth: MAR
+  dateYear: 2024
   durationMinutes: 45
 career:
 - company: SimplexaCode AG

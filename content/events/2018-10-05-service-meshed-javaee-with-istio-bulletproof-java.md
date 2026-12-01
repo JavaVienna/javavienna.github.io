@@ -37,7 +37,7 @@ talks:
       \ Kubernetes. Er evangelisiert Java- und Programmierthemen unter https://blog.sebastian-daschner.com\
       \ und auf Twitter unter @DaschnerS."
     hasBio: true
-    photo: https://github.com/sdaschner.png
+    photo: /img/30140ac0-78bc-4792-a27d-b7639ba5ee0c.jpg
     company: Fairsource
     jobTitle: Chief Technology Officer
     linkedinUrl: https://www.linkedin.com/in/sebastian-daschner-9894bb103/
@@ -79,7 +79,7 @@ talks:
       \ Kubernetes. Er evangelisiert Java- und Programmierthemen unter https://blog.sebastian-daschner.com\
       \ und auf Twitter unter @DaschnerS."
     hasBio: true
-    photo: https://github.com/sdaschner.png
+    photo: /img/30140ac0-78bc-4792-a27d-b7639ba5ee0c.jpg
     company: Fairsource
     jobTitle: Chief Technology Officer
     linkedinUrl: https://www.linkedin.com/in/sebastian-daschner-9894bb103/

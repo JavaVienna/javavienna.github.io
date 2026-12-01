@@ -30,7 +30,7 @@ talks:
     slug: gergo-barany
     bio: Gergö Barany is a member of the GraalVM compiler team at Oracle Labs.
     hasBio: true
-    photo: https://github.com/gergo-.png
+    photo: /img/7e1771cf-fbac-4bfe-820d-19462d4fb9ba.jpg
     company: Oracle
     jobTitle: Senior Software Engineer
     linkedinUrl: null
@@ -64,7 +64,7 @@ talks:
       \ technology conferences and regularly publishes articles on blog.dynatrace.com.\
       \ You can follow him on Twitter: @grabnerandi"
     hasBio: true
-    photo: https://github.com/grabnerandi.png
+    photo: /img/df597cfc-cdd6-4a6a-bbbf-cc60fd58ddf1.jpg
     company: dynatrace
     jobTitle: DevOps Activist
     linkedinUrl: https://www.linkedin.com/in/grabnerandi/

@@ -40,7 +40,7 @@ talks:
       \ also the co-organizer of the Java User Group Bonn meetup and a frequent speaker\
       \ at various Meetups and conferences."
     hasBio: true
-    photo: https://github.com/Vadym79.png
+    photo: /img/14e6d825-35f1-41fe-9624-0671f96e0cb5.jpg
     company: ip.labs GmbH
     jobTitle: Head Of Development
     linkedinUrl: https://www.linkedin.com/in/vadymkazulkin/
@@ -78,7 +78,7 @@ talks:
       \ also the co-organizer of the Java User Group Bonn meetup and a frequent speaker\
       \ at various Meetups and conferences."
     hasBio: true
-    photo: https://github.com/Vadym79.png
+    photo: /img/14e6d825-35f1-41fe-9624-0671f96e0cb5.jpg
     company: ip.labs GmbH
     jobTitle: Head Of Development
     linkedinUrl: https://www.linkedin.com/in/vadymkazulkin/
@@ -92,7 +92,7 @@ talks:
     title: Slides
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -100,7 +100,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 - companyName: TU Wien

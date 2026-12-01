@@ -4,7 +4,7 @@ id: 65
 title: Roland Kuhn
 name: Roland Kuhn
 slug: roland-kuhn
-photo: https://github.com/rkuhn.png
+photo: /img/ad48b61c-57d9-4afd-bac5-1f771465efe4.jpg
 company: Actyx AG
 jobTitle: CTO and co-founder
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: "Jan 2k20: From Akka Persistence to Factory Automation (Roland Kuhn)"
   eventSlug: 2020-01-20-jan-2k20-from-akka-persistence-to-factory-automat
   dateDisplay: "Jan 20, 2020 at 18:00"
+  dateDay: 20
+  dateMonth: JAN
+  dateYear: 2020
   durationMinutes: 45
 career:
 - company: Actyx AG

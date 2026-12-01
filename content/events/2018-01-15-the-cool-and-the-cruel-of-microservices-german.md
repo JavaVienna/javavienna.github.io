@@ -34,7 +34,7 @@ talks:
       \ Lehre bei der Research Group for Industrial Software (INSO) der TU Wien tä\
       tig."
     hasBio: true
-    photo: https://github.com/struberg.png
+    photo: /img/30a04405-5ffd-40f3-92e7-07673b5b60ad.jpg
     company: Research Industrial Systems Engineering (RISE)
     jobTitle: Senior Software Engineer
     linkedinUrl: null

@@ -32,7 +32,7 @@ talks:
       \ in virtual machines and programming language runtimes, he has contributed\
       \ to several advancements in the field of language implementation."
     hasBio: true
-    photo: https://github.com/chumer.png
+    photo: /img/12da2b0d-adf6-473d-8682-c95049d60ec5.jpg
     company: Oracle
     jobTitle: Consulting Researcher / Engineer
     linkedinUrl: https://www.linkedin.com/in/christianhumer/
@@ -76,7 +76,7 @@ talks:
 
       Gerrit blogs regularly at https://harmonic-code.org, he is an active member of the Java community, where he founded and leads the Java User Group Münster (Germany), he is a JavaOne rockstar and a Java Champion. He is a speaker at conferences and user groups internationally and writes for several magazines.
     hasBio: true
-    photo: https://github.com/HanSolo.png
+    photo: /img/1dcfde88-a678-4cd1-aaed-9c8a7f4d9e59.png
     company: Azul Systems
     jobTitle: Principal Engineer
     linkedinUrl: https://www.linkedin.com/in/gerritgrunwald/
@@ -94,7 +94,7 @@ talks:
     title: Source Code
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -102,7 +102,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 - companyName: TU Wien

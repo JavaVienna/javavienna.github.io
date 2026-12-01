@@ -34,7 +34,7 @@ talks:
       \ active in the software engineering community, organising multiple meetups\
       \ and co-organising SoCraTes UK Unconference."
     hasBio: true
-    photo: https://github.com/JDurstberger.png
+    photo: /img/e0594be9-6896-446d-b5ee-cd3867a27998.jpg
     company: Ursa Agilis Consulting
     jobTitle: Consulting Software Engineer
     linkedinUrl: https://www.linkedin.com/in/jdurstberger/
@@ -71,7 +71,7 @@ talks:
       \ event-driven architectures, CQRS, and Event Sourcing. Andreas is passionate\
       \ about writing clean and efficient code and enjoys tackling complex problems."
     hasBio: true
-    photo: https://github.com/andreasgrill.png
+    photo: /img/6ca15a20-1f37-44da-9004-d6dabcfd8080.png
     company: OpenForce GmbH
     jobTitle: Software Engineer & Architect
     linkedinUrl: https://www.linkedin.com/in/andreas-grill/
@@ -93,11 +93,11 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: OpenForce GmbH
-  logo: https://openforce.com/assets/Uploads/openFORCE-v2.svg
+  logo: /img/fc58b2b6-e966-45f3-8bc4-31339746bfae.svg
   level: Gold
   websiteUrl: https://openforce.com/
 - companyName: Posedio GmbH

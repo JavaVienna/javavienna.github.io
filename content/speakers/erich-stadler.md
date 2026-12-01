@@ -18,11 +18,17 @@ talks:
   eventTitle: '"Angular ❤️ Spring Boot" & "Various ways to jOOQ"'
   eventSlug: 2023-03-06-angular-spring-boot-various-ways-to-jooq
   dateDisplay: "Mar 6, 2023 at 18:00"
+  dateDay: 6
+  dateMonth: MAR
+  dateYear: 2023
   durationMinutes: 45
 - title: "Spring Boot: Testing"
   eventTitle: "January Meetup: Spring Boot: AutoConfiguration & Testing"
   eventSlug: 2019-01-21-january-meetup-spring-boot-autoconfiguration-test
   dateDisplay: "Jan 21, 2019 at 18:00"
+  dateDay: 21
+  dateMonth: JAN
+  dateYear: 2019
   durationMinutes: 45
 career:
 - company: adesso Austria GmbH

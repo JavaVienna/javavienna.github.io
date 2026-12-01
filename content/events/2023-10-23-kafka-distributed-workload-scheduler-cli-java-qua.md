@@ -23,7 +23,7 @@ talks:
     slug: igor-pernek
     bio: Distributed systems engineer and Kafka expert.
     hasBio: true
-    photo: https://github.com/igorper.png
+    photo: /img/cc729c19-032c-4422-b41e-6a5559aebaa0.jpg
     company: dynatrace
     jobTitle: Team Lead & Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/igorpernek/
@@ -47,7 +47,7 @@ talks:
     slug: sebastian-daschner
     bio: "Java Champion, Developer Advocate, and cloud-native expert."
     hasBio: true
-    photo: https://github.com/sdaschner.png
+    photo: /img/30140ac0-78bc-4792-a27d-b7639ba5ee0c.jpg
     company: Fairsource
     jobTitle: Chief Technology Officer
     linkedinUrl: https://www.linkedin.com/in/sebastian-daschner-9894bb103/

@@ -35,7 +35,7 @@ talks:
       \ lecturer at the University Linz and a guest lecturer at several other universities.\
       \ Currently he focuses on allocation profiling and GC monitoring with Dynatrace."
     hasBio: true
-    photo: https://github.com/plengauer.png
+    photo: /img/aa30f5b4-110a-45f3-899c-ff24e28f10c5.png
     company: null
     jobTitle: null
     linkedinUrl: null
@@ -71,7 +71,7 @@ talks:
       \ he regularly travels across Europe and beyond to talk and discuss open source\
       \ software, searching, databases, infrastructure and security."
     hasBio: true
-    photo: https://github.com/xeraa.png
+    photo: /img/16a2d7c6-35d0-49f9-abfd-9ee4fe21fe05.jpg
     company: Elastic
     jobTitle: Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/philippkrenn/

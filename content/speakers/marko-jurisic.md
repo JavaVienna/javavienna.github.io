@@ -18,6 +18,9 @@ talks:
   eventTitle: "Oktober Meetup (in Person): Keycloak + Whats new in Java"
   eventSlug: 2021-10-18-oktober-meetup-in-person-keycloak-whats-new-in-ja
   dateDisplay: "Oct 18, 2021 at 18:00"
+  dateDay: 18
+  dateMonth: OCT
+  dateYear: 2021
   durationMinutes: 45
 career:
 - company: willhaben internet service GmbH & Co KG

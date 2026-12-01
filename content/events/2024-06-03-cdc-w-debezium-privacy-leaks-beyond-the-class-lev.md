@@ -37,7 +37,7 @@ talks:
       \ she hacked CPUs for a living in academia, investigating how hardware behavior\
       \ leaks sensitive data within software. You can reach her on Twitter at @cat_easdon"
     hasBio: true
-    photo: https://github.com/cattius.png
+    photo: /img/f5038c6b-6f7d-40a5-b07d-1de5a2e639c8.png
     company: dynatrace
     jobTitle: Senior Privacy Engineer & Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/easdon/
@@ -81,7 +81,7 @@ talks:
       \ He is a regular speaker at international tech-related and developer conferences\
       \ for several years."
     hasBio: true
-    photo: https://github.com/hpgrahsl.png
+    photo: /img/0cd770f5-a26b-41c0-bd42-4d15aaafd5d1.jpg
     company: Red Hat
     jobTitle: Senior Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/hpgrahsl/
@@ -99,11 +99,11 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: OpenForce GmbH
-  logo: https://openforce.com/assets/Uploads/openFORCE-v2.svg
+  logo: /img/fc58b2b6-e966-45f3-8bc4-31339746bfae.svg
   level: Gold
   websiteUrl: https://openforce.com/
 - companyName: Posedio GmbH

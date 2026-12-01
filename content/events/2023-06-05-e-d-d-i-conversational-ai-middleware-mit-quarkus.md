@@ -75,7 +75,7 @@ talks:
       \ years of experience in Software Engineering and DevOps to the table. He completed\
       \ his studies in Software and Information Engineering at TU Wien."
     hasBio: true
-    photo: https://github.com/okasimlar.png
+    photo: /img/f58509f4-d746-4173-b47d-6097079e9112.png
     company: Posedio GmbH
     jobTitle: Senior Information Technology Consultant
     linkedinUrl: https://www.linkedin.com/in/onur-kasimlar-534078b2/

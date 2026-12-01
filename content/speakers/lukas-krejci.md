@@ -18,6 +18,9 @@ talks:
   eventTitle: '"API on the leash" & "Jakarta EE and the road ahead"'
   eventSlug: 2018-06-25-api-on-the-leash-jakarta-ee-and-the-road-ahead
   dateDisplay: "Jun 25, 2018 at 18:00"
+  dateDay: 25
+  dateMonth: JUN
+  dateYear: 2018
   durationMinutes: 45
 career: []
 ---
