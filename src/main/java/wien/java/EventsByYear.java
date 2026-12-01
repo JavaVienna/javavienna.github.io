@@ -13,6 +13,9 @@ public record EventsByYear(List<YearGroup> list) {
     }
 
     public record EventCard(String title, String dateDisplay, String url,
-                            int talkCount, boolean hasTalks) {
+                            int talkCount, boolean hasTalks, List<SpeakerThumb> speakers) {
+    }
+
+    public record SpeakerThumb(String name, String slug, String photo) {
     }
 }
