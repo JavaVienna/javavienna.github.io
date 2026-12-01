@@ -32,7 +32,7 @@ talks:
       \ in his free time he likes implementing smaller solutions and creating some\
       \ IoT things (Raspberry Pi, NodeMCU)."
     hasBio: true
-    photo: https://github.com/klavoraraurea.png
+    photo: /img/e0aa5842-0bf1-4fb7-a57c-068af2ac11b1.png
     company: Hazelcast
     jobTitle: Developer Advocate
     linkedinUrl: null

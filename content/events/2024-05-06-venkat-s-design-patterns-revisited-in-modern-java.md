@@ -38,7 +38,7 @@ talks:
       \ You can reach him by email at venkats@agiledeveloper.com or on twitter at\
       \ @venkat_s."
     hasBio: true
-    photo: https://github.com/venkats.png
+    photo: /img/83a490c4-7988-4af2-87cf-a4f865aaf38a.jpg
     company: Agile Developer Inc.
     jobTitle: President
     linkedinUrl: https://www.linkedin.com/in/vsubramaniam/
@@ -70,7 +70,7 @@ talks:
       \ You can reach him by email at venkats@agiledeveloper.com or on twitter at\
       \ @venkat_s."
     hasBio: true
-    photo: https://github.com/venkats.png
+    photo: /img/83a490c4-7988-4af2-87cf-a4f865aaf38a.jpg
     company: Agile Developer Inc.
     jobTitle: President
     linkedinUrl: https://www.linkedin.com/in/vsubramaniam/
@@ -80,11 +80,11 @@ talks:
   resources: []
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: OpenForce GmbH
-  logo: https://openforce.com/assets/Uploads/openFORCE-v2.svg
+  logo: /img/fc58b2b6-e966-45f3-8bc4-31339746bfae.svg
   level: Gold
   websiteUrl: https://openforce.com/
 - companyName: Posedio GmbH

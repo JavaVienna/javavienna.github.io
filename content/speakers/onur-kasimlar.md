@@ -4,7 +4,7 @@ id: 40
 title: Onur Kasimlar
 name: Onur Kasimlar
 slug: onur-kasimlar
-photo: https://github.com/okasimlar.png
+photo: /img/f58509f4-d746-4173-b47d-6097079e9112.png
 company: Posedio GmbH
 jobTitle: Senior Information Technology Consultant
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     Kubernetes"'
   eventSlug: 2023-06-05-e-d-d-i-conversational-ai-middleware-mit-quarkus
   dateDisplay: "Jun 5, 2023 at 18:00"
+  dateDay: 5
+  dateMonth: JUN
+  dateYear: 2023
   durationMinutes: 45
 career:
 - company: Posedio GmbH

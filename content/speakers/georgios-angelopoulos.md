@@ -19,6 +19,9 @@ talks:
     \ Agents\""
   eventSlug: 2026-06-29-living-immutable-painless-java-records-zero-deps
   dateDisplay: "Jun 29, 2026 at 18:00"
+  dateDay: 29
+  dateMonth: JUN
+  dateYear: 2026
   durationMinutes: 60
 career:
 - company: Prewave

@@ -18,6 +18,9 @@ talks:
   eventTitle: "Oktober-Meetup: Play!@Craze + Lightning Talks"
   eventSlug: 2017-10-23-oktober-meetup-play-craze-lightning-talks
   dateDisplay: "Oct 23, 2017 at 18:30"
+  dateDay: 23
+  dateMonth: OCT
+  dateYear: 2017
   durationMinutes: 45
 career: []
 ---

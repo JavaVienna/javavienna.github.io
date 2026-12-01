@@ -18,6 +18,9 @@ talks:
   eventTitle: "Blaze-Persistence for JPA + Case Study: Spring Framework at Craftwork"
   eventSlug: 2016-11-14-blaze-persistence-for-jpa-case-study-spring-frame
   dateDisplay: "Nov 14, 2016 at 18:15"
+  dateDay: 14
+  dateMonth: NOV
+  dateYear: 2016
   durationMinutes: 45
 career: []
 ---

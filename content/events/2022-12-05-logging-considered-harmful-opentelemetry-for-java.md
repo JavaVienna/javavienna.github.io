@@ -39,7 +39,7 @@ talks:
       \ throughout the globe. When not working with technology, he also loves coffee\
       \ and to travel the world."
     hasBio: true
-    photo: https://github.com/sdaschner.png
+    photo: /img/30140ac0-78bc-4792-a27d-b7639ba5ee0c.jpg
     company: Fairsource
     jobTitle: Chief Technology Officer
     linkedinUrl: https://www.linkedin.com/in/sebastian-daschner-9894bb103/
@@ -77,7 +77,7 @@ talks:
       \ is constantly traveling Europe and beyond to speak and discuss open source\
       \ software, search, databases, infrastructure, and security."
     hasBio: true
-    photo: https://github.com/xeraa.png
+    photo: /img/16a2d7c6-35d0-49f9-abfd-9ee4fe21fe05.jpg
     company: Elastic
     jobTitle: Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/philippkrenn/

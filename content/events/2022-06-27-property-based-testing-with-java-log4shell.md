@@ -33,7 +33,7 @@ talks:
     bio: "Jan works with people to build better software. His interests span architecture,\
       \ development, and operations. He looks for simple solutions for complex problems."
     hasBio: true
-    photo: https://github.com/jstepien.png
+    photo: /img/3d1372b3-8971-4000-966e-ba4fe5b0c384.jpg
     company: INNOQ
     jobTitle: Senior Consultant
     linkedinUrl: https://www.linkedin.com/in/janstepien/
@@ -59,7 +59,7 @@ talks:
     slug: philipp-krenn
     bio: "Developer advocate at Elastic, specializing in observability and security."
     hasBio: true
-    photo: https://github.com/xeraa.png
+    photo: /img/16a2d7c6-35d0-49f9-abfd-9ee4fe21fe05.jpg
     company: Elastic
     jobTitle: Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/philippkrenn/

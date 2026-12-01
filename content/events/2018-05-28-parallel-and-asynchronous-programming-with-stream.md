@@ -32,7 +32,7 @@ talks:
 
       Venkat is a (co)author of multiple technical books, including the 2007 Jolt Productivity award winning book Practices of an Agile Developer. You can find a list of his books at agiledeveloper.com. You can reach him by email at venkats@agiledeveloper.com or on twitter at @venkat_s.
     hasBio: true
-    photo: https://github.com/venkats.png
+    photo: /img/83a490c4-7988-4af2-87cf-a4f865aaf38a.jpg
     company: Agile Developer Inc.
     jobTitle: President
     linkedinUrl: https://www.linkedin.com/in/vsubramaniam/

@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Is your spring boot app in K8s secure? & "Why just not write bugs?"'
   eventSlug: 2024-06-24-is-your-spring-boot-app-in-k8s-secure-why-just-no
   dateDisplay: "Jun 24, 2024 at 18:00"
+  dateDay: 24
+  dateMonth: JUN
+  dateYear: 2024
   durationMinutes: 45
 career:
 - company: Jetbrains

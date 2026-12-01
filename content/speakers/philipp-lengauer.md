@@ -4,7 +4,7 @@ id: 64
 title: Philipp Lengauer
 name: Philipp Lengauer
 slug: philipp-lengauer
-photo: https://github.com/plengauer.png
+photo: /img/aa30f5b4-110a-45f3-899c-ff24e28f10c5.png
 company: dynatrace
 jobTitle: Software Developer
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Unbiased Allocation Profiling" & "Tracing for Java Developers"'
   eventSlug: 2020-03-02-unbiased-allocation-profiling-tracing-for-java-de
   dateDisplay: "Mar 2, 2020 at 18:00"
+  dateDay: 2
+  dateMonth: MAR
+  dateYear: 2020
   durationMinutes: 45
 career:
 - company: dynatrace

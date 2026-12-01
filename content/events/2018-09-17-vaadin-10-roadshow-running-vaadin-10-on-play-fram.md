@@ -31,7 +31,7 @@ talks:
       \ activities and sports, and making those hobbies more rewarding by developing\
       \ software to support them."
     hasBio: true
-    photo: https://github.com/mstahv.png
+    photo: /img/f62db3d9-2fe6-43e5-845a-05c023e7c551.jpg
     company: Vaadin
     jobTitle: Senior Vaadin Expert
     linkedinUrl: https://www.linkedin.com/in/mattitahvonen/

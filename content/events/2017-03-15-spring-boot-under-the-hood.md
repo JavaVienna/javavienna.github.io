@@ -36,7 +36,7 @@ talks:
       \ vendor leader. Also double as a teacher in universities and higher education\
       \ schools, a trainer and triples as a book author."
     hasBio: true
-    photo: https://github.com/nfrankel.png
+    photo: /img/e706882e-e312-4020-b7d0-f4e59cbfa6fa.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/nicolasfrankel/

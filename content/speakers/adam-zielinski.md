@@ -18,6 +18,9 @@ talks:
   eventTitle: Apache Tapestry 5 + Java Server Monitoring
   eventSlug: 2015-03-30-apache-tapestry-5-java-server-monitoring
   dateDisplay: "Mar 30, 2015 at 18:15"
+  dateDay: 30
+  dateMonth: MAR
+  dateYear: 2015
   durationMinutes: 45
 career:
 - company: Research Industrial Systems Engineering (RISE)

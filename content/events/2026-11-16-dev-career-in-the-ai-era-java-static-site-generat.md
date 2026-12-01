@@ -48,7 +48,11 @@ talks:
     twitter: '@brjavaman'
     github: brjavaman
     website: https://code4.life/
-  resources: []
+  resources:
+  - id: 434
+    type: SLIDES
+    url: https://github.com/JavaVienna/2026-11-16_ai_career/blob/main/presentation.pdf
+    title: Slides
 - id: 164
   title: Java Static Site Generation
   description: |-
@@ -70,10 +74,18 @@ talks:
     twitter: domdorn
     github: domdorn
     website: null
-  resources: []
+  resources:
+  - id: 435
+    type: SLIDES
+    url: https://github.com/JavaVienna/2026-11-16_static_site_generator/blob/main/presentation.pdf
+    title: Slides
+  - id: 436
+    type: CODE
+    url: https://github.com/JavaVienna/2026-11-16_static_site_generator
+    title: Code
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH

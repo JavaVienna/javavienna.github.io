@@ -4,7 +4,7 @@ id: 70
 title: Thomas Wuerthinger
 name: Thomas Wuerthinger
 slug: thomas-wuerthinger
-photo: https://github.com/thomaswue.png
+photo: /img/d9ca0562-cfef-436b-bb31-66ec3b838f1b.png
 company: Oracle
 jobTitle: Vice President of Software Development
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: Maximizing Performance with GraalVM - Java + Scala!
   eventSlug: 2019-09-23-maximizing-performance-with-graalvm-java-scala
   dateDisplay: "Sep 23, 2019 at 18:00"
+  dateDay: 23
+  dateMonth: SEP
+  dateYear: 2019
   durationMinutes: 45
 career:
 - company: Oracle

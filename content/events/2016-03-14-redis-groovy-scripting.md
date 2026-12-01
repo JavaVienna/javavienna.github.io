@@ -52,7 +52,7 @@ talks:
     bio: "Siegfried Göschl is a long-term member of JSUG, part of the ASF community\
       \ and also helps organising the GDG DevFest."
     hasBio: true
-    photo: https://github.com/sgoeschl.png
+    photo: /img/b9768a4f-ace5-41fe-98a9-d9019c7f9bae.jpg
     company: ASCIIFISH Software Consulting GmbH
     jobTitle: Senile Software Engineer
     linkedinUrl: https://www.linkedin.com/in/siegfried-goeschl-0410432/

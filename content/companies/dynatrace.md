@@ -4,7 +4,7 @@ id: 3
 title: dynatrace
 name: dynatrace
 slug: dynatrace
-logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
 hasLogo: true
 websiteUrl: https://dynatrace.com
 isCurrentSponsor: true

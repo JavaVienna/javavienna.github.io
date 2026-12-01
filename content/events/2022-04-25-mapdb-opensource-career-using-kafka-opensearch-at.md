@@ -30,7 +30,7 @@ talks:
       \ IDE plugins, blockchain and database engines. You can find his projects on\
       \ Github at https://github.com/jankotek or follow him on twitter at https://twitter.com/JanKotek"
     hasBio: true
-    photo: https://github.com/jankotek.png
+    photo: /img/e3c4a0ab-bdda-4a2e-acdf-dbc3a9f0e420.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/jan-kotek-343674119/
@@ -62,7 +62,7 @@ talks:
       \ projects, with a big focus on restructuring the existing monolithic software\
       \ into a domain-driven and event-based architecture."
     hasBio: true
-    photo: https://github.com/matthiasseidemann.png
+    photo: /img/7119c3d6-b8c2-4087-991d-49c3f96dabab.png
     company: willhaben internet service GmbH & Co KG
     jobTitle: Java Software Developer
     linkedinUrl: https://www.linkedin.com/in/matthias-seidemann/

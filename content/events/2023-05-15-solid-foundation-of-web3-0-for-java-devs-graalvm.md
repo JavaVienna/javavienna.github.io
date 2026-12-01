@@ -73,7 +73,7 @@ talks:
       \ training. In addition, you can find him giving talks at conferences such as\
       \ Devoxx BE, JAX, and the WeAreDevelopers World Congress."
     hasBio: true
-    photo: https://github.com/rainerhahnekamp.png
+    photo: /img/4924d771-808a-4896-9375-e6388749af6c.jpg
     company: Angular Architects
     jobTitle: Trainer/Consultant
     linkedinUrl: https://www.linkedin.com/in/rainerhahnekamp/

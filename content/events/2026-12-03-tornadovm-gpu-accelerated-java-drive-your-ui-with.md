@@ -64,7 +64,7 @@ talks:
       \ for Vaadin. When he’s not at a conference or experimenting with AI, he enjoys\
       \ surfing. Where and how? Ask him!"
     hasBio: true
-    photo: https://github.com/SebastianKuehnau.png
+    photo: /img/e7e975b6-fb5d-4e4a-9d23-dd37a52cae1b.jpg
     company: Vaadin
     jobTitle: Senior Developer Advocate
     linkedinUrl: https://www.linkedin.com/in/sebastian-kuehnau-2b733b13/
@@ -74,7 +74,7 @@ talks:
   resources: []
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH

@@ -33,7 +33,7 @@ talks:
       \ 2020 he works as full time Hibernate developer at Red Hat. His main interests\
       \ are in distributed systems, database technologies and everything Java/JVM-related."
     hasBio: true
-    photo: https://github.com/beikov.png
+    photo: /img/e7ad5ef6-e1e6-46b4-b022-21873527efc9.jpg
     company: Red Hat
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/christian-beikov/
@@ -67,7 +67,7 @@ talks:
       \ (2008) JavaServer Faces 2.0: The Complete Reference (2010) and Hudson Continuous\
       \ Integration In Practice (2013)."
     hasBio: true
-    photo: https://github.com/edburns.png
+    photo: /img/903382bf-1613-4a15-b628-a90d75ef4643.jpg
     company: Microsoft
     jobTitle: Principal Architect for Java
     linkedinUrl: https://www.linkedin.com/in/edburns/

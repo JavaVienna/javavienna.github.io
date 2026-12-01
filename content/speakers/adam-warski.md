@@ -19,6 +19,9 @@ talks:
     service Fmwk\""
   eventSlug: 2026-06-01-from-reactive-streams-virtual-threads-flows-armer
   dateDisplay: "Jun 1, 2026 at 18:00"
+  dateDay: 1
+  dateMonth: JUN
+  dateYear: 2026
   durationMinutes: 60
 career: []
 ---

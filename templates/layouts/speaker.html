@@ -4,31 +4,77 @@ layout: main
 {@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
 
-<a href="{site.url('/speakers/')}" class="text-sm text-blue-600 hover:underline">&larr; Back to Speakers</a>
-
-<div class="mt-6 flex flex-col items-center text-center">
-  {#if page.data.photo}
-    <img src="{#if page.data.photo.startsWith('/')}{site.url(page.data.photo)}{#else}{page.data.photo}{/if}"
-         alt="{page.data.name}" class="w-40 h-40 rounded-full object-cover mb-4">
-  {#else}
-    <div class="w-40 h-40 rounded-full bg-slate-200 flex items-center justify-center text-4xl text-slate-500 font-semibold mb-4">
-      {page.data.name.charAt(0)}
+{#let brand=cdi:branding.speakers.get(page.data.slug)}
+{#if cdi:branding.brandedSlugs.contains(page.data.slug)}
+  {! LinkedIn-style branded header: auto-advancing banner slideshow + overlapping round photo, left-aligned !}
+  <div class="mt-6 rounded-xl overflow-hidden border border-slate-200 bg-white">
+    <div data-slideshow data-interval="{brand.intervalSeconds}" class="relative aspect-[1584/396] bg-slate-100">
+      {#for img in brand.images}
+        <img data-slide src="{site.url(img.src)}" alt="{img.alt ?: page.data.name}"
+             class="absolute inset-0 w-full h-full object-cover transition-opacity duration-700"
+             style="opacity:{#if img_index == 0}1{#else}0{/if}">
+      {/for}
+      {#if brand.images.size() > 1}
+        <div class="absolute bottom-3 right-4 flex gap-2">
+          {#for img in brand.images}
+            <button type="button" data-dot aria-label="Show slide {img_count}" class="h-2.5 w-2.5 rounded-full"></button>
+          {/for}
+        </div>
+      {/if}
     </div>
-  {/if}
-  <h1 class="text-3xl font-bold text-slate-900">{page.data.name}</h1>
-  {#if page.data.jobTitle || page.data.company}
-    <p class="text-blue-600 mt-1">
-      {#if page.data.jobTitle}{page.data.jobTitle}{/if}{#if page.data.jobTitle && page.data.company} at {/if}{#if page.data.company}{page.data.company}{/if}
-    </p>
-  {/if}
-
-  <div class="flex gap-4 mt-4 text-sm">
-    {#if page.data.linkedinUrl}<a href="{page.data.linkedinUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">LinkedIn</a>{/if}
-    {#if page.data.twitter}<a href="https://twitter.com/{page.data.twitter}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Twitter</a>{/if}
-    {#if page.data.github}<a href="https://github.com/{page.data.github}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">GitHub</a>{/if}
-    {#if page.data.website}<a href="{page.data.website}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Website</a>{/if}
+    <div class="px-6 pb-6">
+      <div class="relative z-10 -mt-16 sm:-mt-20">
+        {#if page.data.photo}
+          <img src="{#if page.data.photo.startsWith('/')}{site.url(page.data.photo)}{#else}{page.data.photo}{/if}"
+               alt="{page.data.name}" class="w-32 h-32 rounded-full object-cover ring-4 ring-white bg-white shadow">
+        {#else}
+          <div class="w-32 h-32 rounded-full bg-slate-200 ring-4 ring-white shadow flex items-center justify-center text-4xl text-slate-500 font-semibold">
+            {page.data.name.charAt(0)}
+          </div>
+        {/if}
+      </div>
+      <h1 class="text-3xl font-bold text-slate-900 mt-4">{page.data.name}</h1>
+      {#if page.data.jobTitle || page.data.company}
+        <p class="text-blue-600 mt-1">
+          {#if page.data.jobTitle}{page.data.jobTitle}{/if}{#if page.data.jobTitle && page.data.company} at {/if}{#if page.data.company}{page.data.company}{/if}
+        </p>
+      {/if}
+      <div class="flex gap-4 mt-4 text-sm">
+        {#if page.data.linkedinUrl}<a href="{page.data.linkedinUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">LinkedIn</a>{/if}
+        {#if page.data.twitter}<a href="https://twitter.com/{page.data.twitter}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Twitter</a>{/if}
+        {#if page.data.github}<a href="https://github.com/{page.data.github}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">GitHub</a>{/if}
+        {#if page.data.website}<a href="{page.data.website}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Website</a>{/if}
+      </div>
+    </div>
   </div>
-</div>
+  <script defer src="{site.url('/assets/slideshow.js')}"></script>
+{#else}
+  <a href="{site.url('/speakers/')}" class="text-sm text-blue-600 hover:underline">&larr; Back to Speakers</a>
+  <div class="mt-6 flex flex-col items-center text-center">
+    {#if page.data.photo}
+      <img src="{#if page.data.photo.startsWith('/')}{site.url(page.data.photo)}{#else}{page.data.photo}{/if}"
+           alt="{page.data.name}" class="w-40 h-40 rounded-full object-cover mb-4">
+    {#else}
+      <div class="w-40 h-40 rounded-full bg-slate-200 flex items-center justify-center text-4xl text-slate-500 font-semibold mb-4">
+        {page.data.name.charAt(0)}
+      </div>
+    {/if}
+    <h1 class="text-3xl font-bold text-slate-900">{page.data.name}</h1>
+    {#if page.data.jobTitle || page.data.company}
+      <p class="text-blue-600 mt-1">
+        {#if page.data.jobTitle}{page.data.jobTitle}{/if}{#if page.data.jobTitle && page.data.company} at {/if}{#if page.data.company}{page.data.company}{/if}
+      </p>
+    {/if}
+
+    <div class="flex gap-4 mt-4 text-sm">
+      {#if page.data.linkedinUrl}<a href="{page.data.linkedinUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">LinkedIn</a>{/if}
+      {#if page.data.twitter}<a href="https://twitter.com/{page.data.twitter}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Twitter</a>{/if}
+      {#if page.data.github}<a href="https://github.com/{page.data.github}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">GitHub</a>{/if}
+      {#if page.data.website}<a href="{page.data.website}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Website</a>{/if}
+    </div>
+  </div>
+{/if}
+{/let}
 
 {#if page.data.hasBio}
   <article class="max-w-2xl mx-auto mt-8 whitespace-pre-line leading-relaxed text-slate-700">{#insert /}</article>
@@ -39,12 +85,21 @@ layout: main
     <h2 class="text-xl font-bold text-slate-800 mb-4">Talks at Java Vienna</h2>
     <div class="space-y-4">
       {#for talk in page.data.talks}
-        <a href="{site.url('/events/')}{talk.eventSlug}/" class="block border border-slate-200 rounded-lg p-5 hover:shadow-md transition">
-          <h3 class="font-semibold text-slate-900">{talk.title}</h3>
-          <p class="text-sm text-slate-500 mt-1">
-            {talk.eventTitle} &middot; {talk.dateDisplay}{#if talk.durationMinutes} &middot; {talk.durationMinutes} min{/if}
-          </p>
-        </a>
+        <div class="flex items-stretch gap-4">
+          {#if talk.dateDay}
+            <div class="flex-shrink-0 w-14 flex flex-col items-center justify-center text-center leading-none">
+              <span class="text-2xl font-bold text-slate-900">{talk.dateDay}</span>
+              <span class="text-xs font-semibold uppercase tracking-wide text-slate-500 mt-1">{talk.dateMonth}</span>
+              <span class="text-xs text-slate-400 mt-0.5">{talk.dateYear}</span>
+            </div>
+          {/if}
+          <a href="{site.url('/events/')}{talk.eventSlug}/" class="flex-1 block border border-slate-200 rounded-lg p-5 hover:shadow-md transition">
+            <h3 class="font-semibold text-slate-900">{talk.title}</h3>
+            <p class="text-sm text-slate-500 mt-1">
+              {talk.eventTitle}{#if talk.durationMinutes} &middot; {talk.durationMinutes} min{/if}
+            </p>
+          </a>
+        </div>
       {/for}
     </div>
   </div>

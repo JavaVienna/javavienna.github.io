@@ -35,7 +35,7 @@ talks:
     slug: marco-sussitz
     bio: Backend developer and microservices architect.
     hasBio: true
-    photo: https://github.com/ReneThu.png
+    photo: /img/b1ce8919-5ea9-43ee-afb3-073bbc2c2828.jpg
     company: dynatrace
     jobTitle: Software Developer
     linkedinUrl: https://www.linkedin.com/in/marco-sussitz-639315172/
@@ -101,11 +101,11 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: OpenForce GmbH
-  logo: https://openforce.com/assets/Uploads/openFORCE-v2.svg
+  logo: /img/fc58b2b6-e966-45f3-8bc4-31339746bfae.svg
   level: Gold
   websiteUrl: https://openforce.com/
 - companyName: Posedio GmbH

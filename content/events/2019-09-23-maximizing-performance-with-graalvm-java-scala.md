@@ -30,7 +30,7 @@ talks:
     slug: thomas-wuerthinger
     bio: GraalVM architect and JVM researcher.
     hasBio: true
-    photo: https://github.com/thomaswue.png
+    photo: /img/d9ca0562-cfef-436b-bb31-66ec3b838f1b.png
     company: Oracle
     jobTitle: Senior Research Director
     linkedinUrl: https://www.linkedin.com/in/thomaswue/

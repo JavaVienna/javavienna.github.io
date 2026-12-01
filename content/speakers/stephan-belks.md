@@ -19,6 +19,9 @@ talks:
     Java @ AWS"'
   eventSlug: 2023-12-04-os-profiling-code-improvements-reasonable-cloud-p
   dateDisplay: "Dec 4, 2023 at 18:00"
+  dateDay: 4
+  dateMonth: DEC
+  dateYear: 2023
   durationMinutes: 45
 career: []
 ---

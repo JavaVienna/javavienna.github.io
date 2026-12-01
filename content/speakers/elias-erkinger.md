@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Debugging Class Loading with GDB" + "Be a better SW-Eng with AI"'
   eventSlug: 2026-09-21-debugging-class-loading-with-gdb-be-a-better-sw-e
   dateDisplay: "Sep 21, 2026 at 18:00"
+  dateDay: 21
+  dateMonth: SEP
+  dateYear: 2026
   durationMinutes: 60
 career:
 - company: ACTIVE SOLUTION GmbH

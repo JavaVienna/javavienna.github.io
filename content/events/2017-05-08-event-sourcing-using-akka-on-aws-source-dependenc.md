@@ -65,7 +65,7 @@ talks:
       the main author of srcdeps. Maven builds and maintenance of complex dependency
       hierarchies belong to his daily duties.
     hasBio: true
-    photo: https://github.com/ppalaga.png
+    photo: /img/2f59a4a1-6393-4ec1-8261-897ac0ac00c8.jpg
     company: Red Hat
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/ppalaga/

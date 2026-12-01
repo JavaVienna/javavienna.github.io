@@ -78,7 +78,7 @@ talks:
       Entwickler, Consultant, manchmal Konferenzsprecher, Autor und Java / Jakarta (SE/EE) / MicroProfile Enthusiast.
       Adam Bien (adambien.blog) arbeitet mit Java seit JDK 1.0, JavaScript seit LiveScript und hat immer noch sehr viel Spass am Programmieren. Adam veranstaltet regelmässig Java EE / WebStandards / JavaScript Workshops am Flughafen München (http://airhacks.com).
     hasBio: true
-    photo: https://github.com/AdamBien.png
+    photo: /img/598016e5-ad07-4097-87d2-b8db0d585944.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/adam-bien/
@@ -108,7 +108,7 @@ talks:
     title: zb - zero dependencies java build tool
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH

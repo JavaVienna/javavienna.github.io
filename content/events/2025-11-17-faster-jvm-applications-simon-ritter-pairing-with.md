@@ -63,7 +63,7 @@ talks:
       \ Spass am Programmieren. Adam veranstaltet regelmässig Java EE / WebStandards\
       \ / JavaScript Workshops am Flughafen München (http://airhacks.com)."
     hasBio: true
-    photo: https://github.com/AdamBien.png
+    photo: /img/598016e5-ad07-4097-87d2-b8db0d585944.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/adam-bien/
@@ -73,7 +73,7 @@ talks:
   resources: []
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -81,7 +81,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 ---

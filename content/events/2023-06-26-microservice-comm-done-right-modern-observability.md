@@ -70,7 +70,7 @@ talks:
       \ early 2021 and was involved in expanding Dynatrace's support for OpenTelemetry.\
       \ Georg is interested in Open Source, Observability and Cloud Native development."
     hasBio: true
-    photo: https://media.licdn.com/dms/image/v2/C5603AQFVFZZsH4zC5w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1597943810151?e=1755734400&v=beta&t=y5yxg1XAr0UDePKWMhmsLeMnoTwiN86KFCV2PfmFhh0
+    photo: /img/8af4d6a7-a2ba-46ac-8af0-3cc7a3e3233b.jpg
     company: dynatrace
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/pirgeo/

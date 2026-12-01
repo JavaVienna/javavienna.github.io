@@ -4,7 +4,7 @@ id: 77
 title: Mark Struberg
 name: Mark Struberg
 slug: mark-struberg
-photo: https://github.com/struberg.png
+photo: /img/30a04405-5ffd-40f3-92e7-07673b5b60ad.jpg
 company: Research Industrial Systems Engineering (RISE)
 jobTitle: Senior Software Engineer
 talkCount: 2
@@ -18,11 +18,17 @@ talks:
   eventTitle: '"API on the leash" & "Jakarta EE and the road ahead"'
   eventSlug: 2018-06-25-api-on-the-leash-jakarta-ee-and-the-road-ahead
   dateDisplay: "Jun 25, 2018 at 18:00"
+  dateDay: 25
+  dateMonth: JUN
+  dateYear: 2018
   durationMinutes: 45
 - title: The cool and the cruel of MicroServices
   eventTitle: "The cool and the cruel of MicroServices [German]"
   eventSlug: 2018-01-15-the-cool-and-the-cruel-of-microservices-german
   dateDisplay: "Jan 15, 2018 at 18:00"
+  dateDay: 15
+  dateMonth: JAN
+  dateYear: 2018
   durationMinutes: 45
 career:
 - company: Research Industrial Systems Engineering (RISE)

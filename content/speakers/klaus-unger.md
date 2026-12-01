@@ -4,7 +4,7 @@ id: 46
 title: Klaus Unger
 name: Klaus Unger
 slug: klaus-unger
-photo: https://github.com/KlausUnger.png
+photo: /img/ba77950e-c995-442f-b7e9-08527849f279.jpg
 company: Software Craftsmen GmbH & Co KG
 jobTitle: CEO
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Angular ❤️ Spring Boot" & "Various ways to jOOQ"'
   eventSlug: 2023-03-06-angular-spring-boot-various-ways-to-jooq
   dateDisplay: "Mar 6, 2023 at 18:00"
+  dateDay: 6
+  dateMonth: MAR
+  dateYear: 2023
   durationMinutes: 45
 career:
 - company: Software Craftsmen GmbH & Co KG

@@ -4,7 +4,7 @@ id: 10
 title: Kevin Watzal
 name: Kevin Watzal
 slug: kevin-watzal
-photo: https://github.com/doompickaxe.png
+photo: /img/ba8e0fd5-aeed-4e38-a595-4ed3bb1b3457.png
 company: HOTSOURCE
 jobTitle: Lead Backend Software Engineer
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: "\"JVMTI: what's the JVM Tool Interface\" + \"Fun with Flags: OpenFeature\""
   eventSlug: 2025-05-05-jvmti-what-s-the-jvm-tool-interface-fun-with-flag
   dateDisplay: "May 5, 2025 at 18:00"
+  dateDay: 5
+  dateMonth: MAY
+  dateYear: 2025
   durationMinutes: 45
 career:
 - company: HOTSOURCE

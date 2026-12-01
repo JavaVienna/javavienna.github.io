@@ -4,7 +4,7 @@ id: 5
 title: Simon Gartner
 name: Simon Gartner
 slug: simon-gartner
-photo: https://github.com/sgartner03.png
+photo: /img/db57d556-3ef4-479e-b313-cb8c903ca3fd.jpg
 company: Gepardec IT Services GmbH
 jobTitle: Junior Java Engineer
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     boot)"'
   eventSlug: 2025-06-02-openrewrite-in-a-nutshell-how-john-started-to-lik
   dateDisplay: "Jun 2, 2025 at 18:00"
+  dateDay: 2
+  dateMonth: JUN
+  dateYear: 2025
   durationMinutes: 60
 career:
 - company: Gepardec IT Services GmbH

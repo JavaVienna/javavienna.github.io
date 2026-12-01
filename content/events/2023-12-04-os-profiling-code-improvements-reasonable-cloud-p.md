@@ -24,7 +24,7 @@ talks:
     slug: andrew-poulter
     bio: Software engineer and performance specialist.
     hasBio: true
-    photo: https://github.com/AJPoulter.png
+    photo: /img/b67bef72-b8f2-4fe0-87df-6efed114940c.jpg
     company: dynatrace
     jobTitle: Team Captain & Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/andrew-p-2b0b7785/
@@ -71,7 +71,7 @@ talks:
       \ sehr viel Spass am Programmieren. Adam veranstaltet regelmässig Java EE /\
       \ WebStandards / JavaScript Workshops am Flughafen München (http://airhacks.com)."
     hasBio: true
-    photo: https://github.com/AdamBien.png
+    photo: /img/598016e5-ad07-4097-87d2-b8db0d585944.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/adam-bien/

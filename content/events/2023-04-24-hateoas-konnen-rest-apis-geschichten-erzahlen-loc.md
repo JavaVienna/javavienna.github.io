@@ -32,7 +32,7 @@ talks:
       \ all over the world and researching his favorite topics around Java modularity,\
       \ μservices, distributed systems architecture, and software craftsmanship."
     hasBio: true
-    photo: https://github.com/azzazzel.png
+    photo: /img/ccfc4898-50a9-42f9-9cae-5cc26d2a2083.png
     company: AxonIQ
     jobTitle: VP of Developer Experience
     linkedinUrl: https://www.linkedin.com/in/milendyankov/
@@ -66,7 +66,7 @@ talks:
 
       Seine Expertise & langjährige Berufserfahrung hat er unter anderem als Dozent für Verteilte Systeme an der HFT Stuttgart zur Nachwuchsförderung eingesetzt.
     hasBio: true
-    photo: https://github.com/magoeke.png
+    photo: /img/7f66bfd0-17a3-4836-96b1-74a7dede6493.jpg
     company: doubleSlash Net-Business GmbH
     jobTitle: Software Developer
     linkedinUrl: https://www.linkedin.com/in/maximilian-g%C3%B6ke-b11b88146/

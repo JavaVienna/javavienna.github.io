@@ -18,18 +18,24 @@ layout: main
 
 {#if cdi:home.nextUpcoming}
 <h2 class="text-xl font-bold text-slate-800 mb-4">Next Upcoming Event</h2>
-<a href="{site.url(cdi:home.nextUpcoming.url)}" class="block border border-sky-200 bg-sky-50 rounded-lg p-5 mb-10 hover:shadow-md transition">
-  <h3 class="font-semibold text-slate-900">{cdi:home.nextUpcoming.title}</h3>
-  <p class="text-sm text-slate-500 mt-1">{cdi:home.nextUpcoming.dateDisplay}</p>
+<a href="{site.url(cdi:home.nextUpcoming.url)}" class="flex items-center justify-between gap-4 border border-sky-200 bg-sky-50 rounded-lg p-5 mb-10 hover:shadow-md transition">
+  <div class="min-w-0">
+    <h3 class="font-semibold text-slate-900">{cdi:home.nextUpcoming.title}</h3>
+    <p class="text-sm text-slate-500 mt-1">{cdi:home.nextUpcoming.dateDisplay}</p>
+  </div>
+  {#speakerFaces ev=cdi:home.nextUpcoming site=site /}
 </a>
 {/if}
 
 <h2 class="text-xl font-bold text-slate-800 mb-4">Recent Past Events</h2>
 <div class="space-y-4 mb-12">
   {#for ev in cdi:home.recentPast}
-    <a href="{site.url(ev.url)}" class="block border border-slate-200 rounded-lg p-5 hover:shadow-md transition">
-      <h3 class="font-semibold text-slate-900">{ev.title}</h3>
-      <p class="text-sm text-slate-500 mt-1">{ev.dateDisplay}</p>
+    <a href="{site.url(ev.url)}" class="flex items-center justify-between gap-4 border border-slate-200 rounded-lg p-5 hover:shadow-md transition">
+      <div class="min-w-0">
+        <h3 class="font-semibold text-slate-900">{ev.title}</h3>
+        <p class="text-sm text-slate-500 mt-1">{ev.dateDisplay}</p>
+      </div>
+      {#speakerFaces ev=ev site=site /}
     </a>
   {/for}
 </div>

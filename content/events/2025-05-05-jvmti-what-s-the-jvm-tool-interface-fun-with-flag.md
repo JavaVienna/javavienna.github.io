@@ -31,7 +31,7 @@ talks:
 
       In addition to his expertise in software development, Kevin is also passionate about sustainability and nutrition.
     hasBio: true
-    photo: https://github.com/doompickaxe.png
+    photo: /img/ba8e0fd5-aeed-4e38-a595-4ed3bb1b3457.png
     company: HOTSOURCE
     jobTitle: Lead Backend Software Engineer
     linkedinUrl: https://www.linkedin.com/in/kevin-watzal-09874016a/
@@ -69,7 +69,7 @@ talks:
 
       Outside of coding, Simon is an avid adventurer—often found climbing or hiking. He’s also a strong supporter of community-driven hospitality platforms like Couchsurfing and Warmshowers.
     hasBio: true
-    photo: https://github.com/aepfli.png
+    photo: /img/184d21fa-a259-464e-bac5-7f2adc541c2c.jpg
     company: dynatrace
     jobTitle: Senior Software Engineer
     linkedinUrl: https://www.linkedin.com/in/aepfli/
@@ -87,7 +87,7 @@ talks:
     title: Code
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -95,7 +95,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 - companyName: TU Wien

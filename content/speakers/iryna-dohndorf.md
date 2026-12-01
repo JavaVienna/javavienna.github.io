@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Unbreakable by design" + "Heaps of Trouble"'
   eventSlug: 2026-06-15-unbreakable-by-design-heaps-of-trouble
   dateDisplay: "Jun 15, 2026 at 18:00"
+  dateDay: 15
+  dateMonth: JUN
+  dateYear: 2026
   durationMinutes: 60
 career: []
 ---

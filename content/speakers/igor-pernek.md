@@ -4,7 +4,7 @@ id: 36
 title: Igor Pernek
 name: Igor Pernek
 slug: igor-pernek
-photo: https://github.com/igorper.png
+photo: /img/cc729c19-032c-4422-b41e-6a5559aebaa0.jpg
 company: dynatrace
 jobTitle: Team Lead & Principal Software Engineer
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     \ &GraalVM"
   eventSlug: 2023-10-23-kafka-distributed-workload-scheduler-cli-java-qua
   dateDisplay: "Oct 23, 2023 at 18:00"
+  dateDay: 23
+  dateMonth: OCT
+  dateYear: 2023
   durationMinutes: 45
 career:
 - company: dynatrace

@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Multithreading under the lens" + "Own Your Domain Before It Owns You"'
   eventSlug: 2026-01-19-multithreading-under-the-lens-own-your-domain-bef
   dateDisplay: "Jan 19, 2026 at 18:00"
+  dateDay: 19
+  dateMonth: JAN
+  dateYear: 2026
   durationMinutes: 60
 career: []
 ---

@@ -28,7 +28,7 @@ talks:
     slug: ed-burns
     bio: Jakarta EE specification lead and Azure Java advocate.
     hasBio: true
-    photo: https://github.com/edburns.png
+    photo: /img/903382bf-1613-4a15-b628-a90d75ef4643.jpg
     company: Microsoft
     jobTitle: Principal Architect for Java
     linkedinUrl: https://www.linkedin.com/in/edburns/
@@ -69,7 +69,7 @@ talks:
     slug: ed-burns
     bio: Jakarta EE specification lead and Azure Java advocate.
     hasBio: true
-    photo: https://github.com/edburns.png
+    photo: /img/903382bf-1613-4a15-b628-a90d75ef4643.jpg
     company: Microsoft
     jobTitle: Principal Architect for Java
     linkedinUrl: https://www.linkedin.com/in/edburns/
@@ -102,7 +102,7 @@ talks:
     slug: ed-burns
     bio: Jakarta EE specification lead and Azure Java advocate.
     hasBio: true
-    photo: https://github.com/edburns.png
+    photo: /img/903382bf-1613-4a15-b628-a90d75ef4643.jpg
     company: Microsoft
     jobTitle: Principal Architect for Java
     linkedinUrl: https://www.linkedin.com/in/edburns/
@@ -116,11 +116,11 @@ talks:
     title: Video
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: OpenForce GmbH
-  logo: https://openforce.com/assets/Uploads/openFORCE-v2.svg
+  logo: /img/fc58b2b6-e966-45f3-8bc4-31339746bfae.svg
   level: Gold
   websiteUrl: https://openforce.com/
 - companyName: Posedio GmbH

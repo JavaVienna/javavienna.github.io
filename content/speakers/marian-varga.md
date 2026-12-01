@@ -19,6 +19,9 @@ talks:
     \ Registries\""
   eventSlug: 2026-04-29-openjdk-the-jcp-and-jugs-become-a-beyond-senior-e
   dateDisplay: "Apr 29, 2026 at 18:00"
+  dateDay: 29
+  dateMonth: APR
+  dateYear: 2026
   durationMinutes: 60
 career: []
 ---

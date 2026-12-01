@@ -19,6 +19,9 @@ talks:
     \ mit Java"
   eventSlug: 2021-05-20-release-early-release-often-spring-tricks-kuberne
   dateDisplay: "May 20, 2021 at 17:45"
+  dateDay: 20
+  dateMonth: MAY
+  dateYear: 2021
   durationMinutes: 45
 career:
 - company: Spread Group

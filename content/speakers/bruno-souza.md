@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Dev Career in the AI Era" + "Java Static Site Generation"'
   eventSlug: 2026-11-16-dev-career-in-the-ai-era-java-static-site-generat
   dateDisplay: "Nov 16, 2026 at 18:00"
+  dateDay: 16
+  dateMonth: NOV
+  dateYear: 2026
   durationMinutes: 60
 - title: "OpenJDK, the JCP and JUGs: contributing to Java to become a beyond senior\
     \ expert"
@@ -25,6 +28,9 @@ talks:
     \ Registries\""
   eventSlug: 2026-04-29-openjdk-the-jcp-and-jugs-become-a-beyond-senior-e
   dateDisplay: "Apr 29, 2026 at 18:00"
+  dateDay: 29
+  dateMonth: APR
+  dateYear: 2026
   durationMinutes: 60
 career: []
 ---

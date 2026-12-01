@@ -30,7 +30,7 @@ talks:
       und Chefentwickler bei Phactum (http://www.phactum.at) und fokussiert seit einigen
       Jahre auf Geschäftsprozessmanagement.
     hasBio: true
-    photo: https://github.com/stephanpelikan.png
+    photo: /img/fe6c6075-bd18-4ad7-b09a-1228d5a9ae53.png
     company: camunda BPM
     jobTitle: Software Developer
     linkedinUrl: https://www.linkedin.com/in/stephan-pelikan-a05531162/

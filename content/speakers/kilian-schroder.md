@@ -4,7 +4,7 @@ id: 35
 title: Kilian Schröder
 name: Kilian Schröder
 slug: kilian-schroder
-photo: https://github.com/kilianschroed.png
+photo: /img/51b8e70a-c1e1-4567-a017-53134e189ca8.png
 company: cloudflight
 jobTitle: "Technical Architect, Software Engineer"
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: November "Keycloak.X & quarkus" & "Java containerization deep dive"
   eventSlug: 2023-11-13-november-keycloak-x-quarkus-java-containerization
   dateDisplay: "Nov 13, 2023 at 18:00"
+  dateDay: 13
+  dateMonth: NOV
+  dateYear: 2023
   durationMinutes: 45
 career:
 - company: cloudflight

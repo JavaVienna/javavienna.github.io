@@ -4,7 +4,7 @@ id: 11
 title: Simon Schrottner
 name: Simon Schrottner
 slug: simon-schrottner
-photo: https://github.com/aepfli.png
+photo: /img/184d21fa-a259-464e-bac5-7f2adc541c2c.jpg
 company: dynatrace
 jobTitle: Senior Software Engineer
 talkCount: 1
@@ -18,6 +18,9 @@ talks:
   eventTitle: "\"JVMTI: what's the JVM Tool Interface\" + \"Fun with Flags: OpenFeature\""
   eventSlug: 2025-05-05-jvmti-what-s-the-jvm-tool-interface-fun-with-flag
   dateDisplay: "May 5, 2025 at 18:00"
+  dateDay: 5
+  dateMonth: MAY
+  dateYear: 2025
   durationMinutes: 45
 career:
 - company: dynatrace

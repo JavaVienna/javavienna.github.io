@@ -38,7 +38,7 @@ talks:
       \ Durchführung von Migrationen. Simon konnte mehrere Modernisierungsprojekte,\
       \ wie Frameworkupgrades, effizient und innovativ meisten."
     hasBio: true
-    photo: https://github.com/sgartner03.png
+    photo: /img/db57d556-3ef4-479e-b313-cb8c903ca3fd.jpg
     company: Gepardec IT Services GmbH
     jobTitle: Junior Java Engineer
     linkedinUrl: https://www.linkedin.com/in/simon-gartner-417941236/
@@ -81,7 +81,7 @@ talks:
       \ of the [Barcelona Java User Group](https://github.com/barcelonajug) and a\
       \ Java Champion."
     hasBio: true
-    photo: https://github.com/icougil.png
+    photo: /img/8a3f7d9d-1062-4073-9600-42026e14644c.jpg
     company: dynatrace
     jobTitle: Team Lead
     linkedinUrl: https://www.linkedin.com/in/icougil/
@@ -91,7 +91,7 @@ talks:
   resources: []
 sponsors:
 - companyName: dynatrace
-  logo: https://secure.meetupstatic.com/photos/sponsor/a/5/0/6/iab120x90_2742246.jpeg
+  logo: /img/b3c1c383-ed7c-4790-94ff-26d309fb87a0.jpg
   level: Diamond
   websiteUrl: https://dynatrace.com
 - companyName: Posedio GmbH
@@ -99,7 +99,7 @@ sponsors:
   level: Gold
   websiteUrl: https://posedio.com
 - companyName: bitpanda
-  logo: https://secure.meetupstatic.com/photos/sponsor/b/f/d/9/iab120x90_2749113.jpeg
+  logo: /img/eb5ef591-c90d-4b0b-a388-bba47f5c2676.jpg
   level: Gold
   websiteUrl: https://bitpanda.com
 - companyName: TU Wien

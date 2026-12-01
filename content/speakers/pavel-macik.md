@@ -4,7 +4,7 @@ id: 91
 title: Pavel Macík
 name: Pavel Macík
 slug: pavel-macik
-photo: https://github.com/pmacik.png
+photo: /img/d9d7f28a-571c-4489-a36f-2f70ec51bda2.jpg
 company: Red Hat
 jobTitle: Principal Quality Engineer
 talkCount: 1
@@ -19,6 +19,9 @@ talks:
     testing
   eventSlug: 2015-12-14-netrexx-human-oriented-language-for-the-jvm-perfc
   dateDisplay: "Dec 14, 2015 at 18:15"
+  dateDay: 14
+  dateMonth: DEC
+  dateYear: 2015
   durationMinutes: 45
 career:
 - company: Red Hat

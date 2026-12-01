@@ -19,6 +19,9 @@ talks:
     Bien)
   eventSlug: 2025-11-17-faster-jvm-applications-simon-ritter-pairing-with
   dateDisplay: "Nov 17, 2025 at 18:00"
+  dateDay: 17
+  dateMonth: NOV
+  dateYear: 2025
   durationMinutes: 60
 career: []
 ---

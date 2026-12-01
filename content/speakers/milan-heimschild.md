@@ -18,6 +18,9 @@ talks:
   eventTitle: '"Redis" & "Groovy Scripting"'
   eventSlug: 2016-03-14-redis-groovy-scripting
   dateDisplay: "Mar 14, 2016 at 18:30"
+  dateDay: 14
+  dateMonth: MAR
+  dateYear: 2016
   durationMinutes: 45
 career: []
 ---

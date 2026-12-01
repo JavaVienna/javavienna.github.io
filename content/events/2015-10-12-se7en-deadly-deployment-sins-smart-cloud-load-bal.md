@@ -36,7 +36,7 @@ talks:
     slug: philipp-krenn
     bio: "Developer advocate at Elastic, specializing in observability and security."
     hasBio: true
-    photo: https://github.com/xeraa.png
+    photo: /img/16a2d7c6-35d0-49f9-abfd-9ee4fe21fe05.jpg
     company: null
     jobTitle: null
     linkedinUrl: https://www.linkedin.com/in/philippkrenn/

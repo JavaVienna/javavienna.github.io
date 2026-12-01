@@ -4,28 +4,76 @@ layout: main
 {@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
 
-<a href="{site.url('/companies/')}" class="text-sm text-blue-600 hover:underline">&larr; Back to Companies</a>
-
-<div class="mt-6 flex flex-col items-center text-center">
-  {#if page.data.hasLogo}
-    <img src="{#if page.data.logo.startsWith('/')}{site.url(page.data.logo)}{#else}{page.data.logo}{/if}"
-         alt="{page.data.name}" class="max-h-28 max-w-sm object-contain mb-4">
-  {/if}
-  <h1 class="text-3xl font-bold text-slate-900">{page.data.name}</h1>
-  <div class="flex items-center gap-3 mt-2">
-    {#if page.data.isCurrentSponsor}
-      <span class="text-xs font-medium text-green-700 bg-green-100 rounded px-2 py-0.5">Active Sponsor</span>
-    {#else if page.data.wasSponsor}
-      <span class="text-xs font-medium text-slate-600 bg-slate-100 rounded px-2 py-0.5">Past Sponsor</span>
-    {/if}
-    {#if page.data.totalTalks > 0}
-      <span class="text-sm text-slate-500">{page.data.totalTalks} Total Talks</span>
-    {/if}
+{#let brand=cdi:branding.companies.get(page.data.slug)}
+{#if cdi:branding.brandedSlugs.contains(page.data.slug)}
+  {! LinkedIn-style branded header: cover banner + overlapping square icon, left-aligned !}
+  <div class="mt-6 rounded-xl overflow-hidden border border-slate-200 bg-white">
+    <div class="aspect-[1128/191] bg-slate-100">
+      <img src="{site.url(brand.banner)}" alt="{brand.bannerAlt ?: page.data.name}"
+           class="w-full h-full object-cover">
+    </div>
+    <div class="px-6 pb-6">
+      <div class="-mt-10 sm:-mt-14 flex items-end">
+        <div class="h-20 w-20 sm:h-28 sm:w-28 rounded-xl bg-white ring-4 ring-white shadow flex items-center justify-center overflow-hidden">
+          {#if brand.icon}
+            <img src="{site.url(brand.icon)}" alt="{page.data.name}" class="h-full w-full object-contain p-1">
+          {#else if page.data.hasLogo}
+            <img src="{#if page.data.logo.startsWith('/')}{site.url(page.data.logo)}{#else}{page.data.logo}{/if}"
+                 alt="{page.data.name}" class="h-full w-full object-contain p-1">
+          {/if}
+        </div>
+      </div>
+      <h1 class="text-3xl font-bold text-slate-900 mt-4">{page.data.name}</h1>
+      <div class="flex items-center gap-3 mt-2">
+        {#if page.data.isCurrentSponsor}
+          <span class="text-xs font-medium text-green-700 bg-green-100 rounded px-2 py-0.5">Active Sponsor</span>
+        {#else if page.data.wasSponsor}
+          <span class="text-xs font-medium text-slate-600 bg-slate-100 rounded px-2 py-0.5">Past Sponsor</span>
+        {/if}
+        {#if page.data.totalTalks > 0}
+          <span class="text-sm text-slate-500">{page.data.totalTalks} Total Talks</span>
+        {/if}
+      </div>
+      <div class="flex items-center gap-4 mt-2 text-sm">
+        {#if page.data.websiteUrl}
+          <a href="{page.data.websiteUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Visit website</a>
+        {/if}
+        {#if brand.linkedinUrl}
+          <a href="{brand.linkedinUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">LinkedIn</a>
+        {/if}
+      </div>
+    </div>
   </div>
-  {#if page.data.websiteUrl}
-    <a href="{page.data.websiteUrl}" target="_blank" rel="noopener" class="text-sm text-blue-600 hover:underline mt-2">Visit website</a>
-  {/if}
-</div>
+{#else}
+  {! No branding: the original centred logo header, with the back link above it !}
+  <a href="{site.url('/companies/')}" class="text-sm text-blue-600 hover:underline">&larr; Back to Companies</a>
+  <div class="mt-6 flex flex-col items-center text-center">
+    {#if page.data.hasLogo}
+      <img src="{#if page.data.logo.startsWith('/')}{site.url(page.data.logo)}{#else}{page.data.logo}{/if}"
+           alt="{page.data.name}" class="max-h-28 max-w-sm object-contain mb-4">
+    {/if}
+    <h1 class="text-3xl font-bold text-slate-900">{page.data.name}</h1>
+    <div class="flex items-center gap-3 mt-2">
+      {#if page.data.isCurrentSponsor}
+        <span class="text-xs font-medium text-green-700 bg-green-100 rounded px-2 py-0.5">Active Sponsor</span>
+      {#else if page.data.wasSponsor}
+        <span class="text-xs font-medium text-slate-600 bg-slate-100 rounded px-2 py-0.5">Past Sponsor</span>
+      {/if}
+      {#if page.data.totalTalks > 0}
+        <span class="text-sm text-slate-500">{page.data.totalTalks} Total Talks</span>
+      {/if}
+    </div>
+    <div class="flex items-center gap-4 mt-2 text-sm">
+      {#if page.data.websiteUrl}
+        <a href="{page.data.websiteUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Visit website</a>
+      {/if}
+      {#if brand && brand.linkedinUrl}
+        <a href="{brand.linkedinUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">LinkedIn</a>
+      {/if}
+    </div>
+  </div>
+{/if}
+{/let}
 
 {#if page.data.hasDescription}
   <article class="max-w-2xl mx-auto mt-8 whitespace-pre-line leading-relaxed text-slate-700">{#insert /}</article>
@@ -36,7 +84,7 @@ layout: main
     <h2 class="text-xl font-bold text-slate-800 mb-4">Current Speakers</h2>
     <div class="space-y-3">
       {#for s in page.data.currentSpeakers}
-        {#companySpeakerCard s=s site=site /}
+        {#companySpeakerCard s=s photo=cdi:companyView.speakerPhotos.get(s.slug) site=site /}
       {/for}
     </div>
   </div>
@@ -47,7 +95,7 @@ layout: main
     <h2 class="text-xl font-bold text-slate-800 mb-4">Past Speakers</h2>
     <div class="space-y-3">
       {#for s in page.data.pastSpeakers}
-        {#companySpeakerCard s=s site=site /}
+        {#companySpeakerCard s=s photo=cdi:companyView.speakerPhotos.get(s.slug) site=site /}
       {/for}
     </div>
   </div>
