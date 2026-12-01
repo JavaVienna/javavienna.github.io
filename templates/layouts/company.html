@@ -36,7 +36,7 @@ layout: main
     <h2 class="text-xl font-bold text-slate-800 mb-4">Current Speakers</h2>
     <div class="space-y-3">
       {#for s in page.data.currentSpeakers}
-        {#companySpeakerCard s=s site=site /}
+        {#companySpeakerCard s=s photo=cdi:companyView.speakerPhotos.get(s.slug) site=site /}
       {/for}
     </div>
   </div>
@@ -47,7 +47,7 @@ layout: main
     <h2 class="text-xl font-bold text-slate-800 mb-4">Past Speakers</h2>
     <div class="space-y-3">
       {#for s in page.data.pastSpeakers}
-        {#companySpeakerCard s=s site=site /}
+        {#companySpeakerCard s=s photo=cdi:companyView.speakerPhotos.get(s.slug) site=site /}
       {/for}
     </div>
   </div>
