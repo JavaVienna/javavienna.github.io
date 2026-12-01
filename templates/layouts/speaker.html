@@ -39,12 +39,21 @@ layout: main
     <h2 class="text-xl font-bold text-slate-800 mb-4">Talks at Java Vienna</h2>
     <div class="space-y-4">
       {#for talk in page.data.talks}
-        <a href="{site.url('/events/')}{talk.eventSlug}/" class="block border border-slate-200 rounded-lg p-5 hover:shadow-md transition">
-          <h3 class="font-semibold text-slate-900">{talk.title}</h3>
-          <p class="text-sm text-slate-500 mt-1">
-            {talk.eventTitle} &middot; {talk.dateDisplay}{#if talk.durationMinutes} &middot; {talk.durationMinutes} min{/if}
-          </p>
-        </a>
+        <div class="flex items-stretch gap-4">
+          {#if talk.dateDay}
+            <div class="flex-shrink-0 w-14 flex flex-col items-center justify-center text-center leading-none">
+              <span class="text-2xl font-bold text-slate-900">{talk.dateDay}</span>
+              <span class="text-xs font-semibold uppercase tracking-wide text-slate-500 mt-1">{talk.dateMonth}</span>
+              <span class="text-xs text-slate-400 mt-0.5">{talk.dateYear}</span>
+            </div>
+          {/if}
+          <a href="{site.url('/events/')}{talk.eventSlug}/" class="flex-1 block border border-slate-200 rounded-lg p-5 hover:shadow-md transition">
+            <h3 class="font-semibold text-slate-900">{talk.title}</h3>
+            <p class="text-sm text-slate-500 mt-1">
+              {talk.eventTitle}{#if talk.durationMinutes} &middot; {talk.durationMinutes} min{/if}
+            </p>
+          </a>
+        </div>
       {/for}
     </div>
   </div>
