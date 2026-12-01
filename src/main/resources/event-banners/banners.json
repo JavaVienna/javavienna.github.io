@@ -1,0 +1,251 @@
+[ {
+  "slug" : "2021-10-18-oktober-meetup-in-person-keycloak-whats-new-in-ja",
+  "url" : "/events/2021-10-18-oktober-meetup-in-person-keycloak-whats-new-in-ja/",
+  "banner" : "/event-banners/2021-10-18-oktober-meetup-in-person-keycloak-whats-new-in-ja.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/c/2/4/5/600_498709733.jpeg"
+}, {
+  "slug" : "2021-11-15-november-meetup-in-person-graalvm-distributed-per",
+  "url" : "/events/2021-11-15-november-meetup-in-person-graalvm-distributed-per/",
+  "banner" : "/event-banners/2021-11-15-november-meetup-in-person-graalvm-distributed-per.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/8/7/9/1/600_499954705.jpeg"
+}, {
+  "slug" : "2022-03-28-hibernate-6-java-jakartaee-azure",
+  "url" : "/events/2022-03-28-hibernate-6-java-jakartaee-azure/",
+  "banner" : "/event-banners/2022-03-28-hibernate-6-java-jakartaee-azure.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/4/7/6/5/600_502218277.jpeg"
+}, {
+  "slug" : "2022-04-25-mapdb-opensource-career-using-kafka-opensearch-at",
+  "url" : "/events/2022-04-25-mapdb-opensource-career-using-kafka-opensearch-at/",
+  "banner" : "/event-banners/2022-04-25-mapdb-opensource-career-using-kafka-opensearch-at.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/9/2/2/f/600_503377423.jpeg"
+}, {
+  "slug" : "2022-05-30-may-meetup-faster-jvm-start-up-techniques-rust-fo",
+  "url" : "/events/2022-05-30-may-meetup-faster-jvm-start-up-techniques-rust-fo/",
+  "banner" : "/event-banners/2022-05-30-may-meetup-faster-jvm-start-up-techniques-rust-fo.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/a/b/7/f/600_504343903.jpeg"
+}, {
+  "slug" : "2022-06-27-property-based-testing-with-java-log4shell",
+  "url" : "/events/2022-06-27-property-based-testing-with-java-log4shell/",
+  "banner" : "/event-banners/2022-06-27-property-based-testing-with-java-log4shell.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/6/7/a/e/600_504506542.jpeg"
+}, {
+  "slug" : "2022-08-04-performance-w-kirk-pepperdine-hibernate-blaze-per",
+  "url" : "/events/2022-08-04-performance-w-kirk-pepperdine-hibernate-blaze-per/",
+  "banner" : "/event-banners/2022-08-04-performance-w-kirk-pepperdine-hibernate-blaze-per.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/a/6/b/6/600_505842678.jpeg"
+}, {
+  "slug" : "2022-09-05-hexagonical-arch-a-testing-securing-quarkus-apps",
+  "url" : "/events/2022-09-05-hexagonical-arch-a-testing-securing-quarkus-apps/",
+  "banner" : "/event-banners/2022-09-05-hexagonical-arch-a-testing-securing-quarkus-apps.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/e/3/a/9/600_506398281.jpeg"
+}, {
+  "slug" : "2022-10-03-java-under-the-hood-of-elasticsearch-look-ma-i-ma",
+  "url" : "/events/2022-10-03-java-under-the-hood-of-elasticsearch-look-ma-i-ma/",
+  "banner" : "/event-banners/2022-10-03-java-under-the-hood-of-elasticsearch-look-ma-i-ma.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/3/9/f/f/600_506894847.jpeg"
+}, {
+  "slug" : "2022-11-07-jsf-is-still-alive-spring-boot-service-ci-cd-open",
+  "url" : "/events/2022-11-07-jsf-is-still-alive-spring-boot-service-ci-cd-open/",
+  "banner" : "/event-banners/2022-11-07-jsf-is-still-alive-spring-boot-service-ci-cd-open.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/3/a/0/3/600_506894851.jpeg"
+}, {
+  "slug" : "2022-12-05-logging-considered-harmful-opentelemetry-for-java",
+  "url" : "/events/2022-12-05-logging-considered-harmful-opentelemetry-for-java/",
+  "banner" : "/event-banners/2022-12-05-logging-considered-harmful-opentelemetry-for-java.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/8/6/1/600_509042145.jpeg"
+}, {
+  "slug" : "2023-03-06-angular-spring-boot-various-ways-to-jooq",
+  "url" : "/events/2023-03-06-angular-spring-boot-various-ways-to-jooq/",
+  "banner" : "/event-banners/2023-03-06-angular-spring-boot-various-ways-to-jooq.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/a/9/9/a/600_511123418.jpeg"
+}, {
+  "slug" : "2023-04-24-hateoas-konnen-rest-apis-geschichten-erzahlen-loc",
+  "url" : "/events/2023-04-24-hateoas-konnen-rest-apis-geschichten-erzahlen-loc/",
+  "banner" : "/event-banners/2023-04-24-hateoas-konnen-rest-apis-geschichten-erzahlen-loc.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/2/0/c/8/600_512348392.jpeg"
+}, {
+  "slug" : "2023-06-26-microservice-comm-done-right-modern-observability",
+  "url" : "/events/2023-06-26-microservice-comm-done-right-modern-observability/",
+  "banner" : "/event-banners/2023-06-26-microservice-comm-done-right-modern-observability.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/3/8/1/0/600_513974352.jpeg"
+}, {
+  "slug" : "2023-09-25-event-driven-architecture-with-axon-framework-the",
+  "url" : "/events/2023-09-25-event-driven-architecture-with-axon-framework-the/",
+  "banner" : "/event-banners/2023-09-25-event-driven-architecture-with-axon-framework-the.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/e/b/d/600_516123773.jpeg"
+}, {
+  "slug" : "2024-01-08-testcontainers-localstack-spring-java-21",
+  "url" : "/events/2024-01-08-testcontainers-localstack-spring-java-21/",
+  "banner" : "/event-banners/2024-01-08-testcontainers-localstack-spring-java-21.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/a/e/8/1/600_518384673.jpeg"
+}, {
+  "slug" : "2024-02-12-debugging-a-debugger-rest-vs-grpc-vs-graphql",
+  "url" : "/events/2024-02-12-debugging-a-debugger-rest-vs-grpc-vs-graphql/",
+  "banner" : "/event-banners/2024-02-12-debugging-a-debugger-rest-vs-grpc-vs-graphql.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/7/5/d/b/600_519090171.jpeg"
+}, {
+  "slug" : "2024-03-11-extend-your-app-securely-parallele-programmierung",
+  "url" : "/events/2024-03-11-extend-your-app-securely-parallele-programmierung/",
+  "banner" : "/event-banners/2024-03-11-extend-your-app-securely-parallele-programmierung.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/4/2/6/e/600_519677006.jpeg"
+}, {
+  "slug" : "2024-04-08-deep-dive-into-hibernate-orm-6-4-features-jvm-per",
+  "url" : "/events/2024-04-08-deep-dive-into-hibernate-orm-6-4-features-jvm-per/",
+  "banner" : "/event-banners/2024-04-08-deep-dive-into-hibernate-orm-6-4-features-jvm-per.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/1/d/1/e/600_520267454.jpeg"
+}, {
+  "slug" : "2024-04-17-jakarta-ee-11-intelligent-apps-in-java-developer",
+  "url" : "/events/2024-04-17-jakarta-ee-11-intelligent-apps-in-java-developer/",
+  "banner" : "/event-banners/2024-04-17-jakarta-ee-11-intelligent-apps-in-java-developer.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/6/7/b/f/600_520466559.jpeg"
+}, {
+  "slug" : "2024-05-06-venkat-s-design-patterns-revisited-in-modern-java",
+  "url" : "/events/2024-05-06-venkat-s-design-patterns-revisited-in-modern-java/",
+  "banner" : "/event-banners/2024-05-06-venkat-s-design-patterns-revisited-in-modern-java.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/d/6/4/d/600_519174861.jpeg"
+}, {
+  "slug" : "2024-06-03-cdc-w-debezium-privacy-leaks-beyond-the-class-lev",
+  "url" : "/events/2024-06-03-cdc-w-debezium-privacy-leaks-beyond-the-class-lev/",
+  "banner" : "/event-banners/2024-06-03-cdc-w-debezium-privacy-leaks-beyond-the-class-lev.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/6/b/d/8/600_521247608.jpeg"
+}, {
+  "slug" : "2024-06-24-is-your-spring-boot-app-in-k8s-secure-why-just-no",
+  "url" : "/events/2024-06-24-is-your-spring-boot-app-in-k8s-secure-why-just-no/",
+  "banner" : "/event-banners/2024-06-24-is-your-spring-boot-app-in-k8s-secure-why-just-no.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/a/6/e/7/600_521682727.jpeg"
+}, {
+  "slug" : "2024-09-30-the-beauty-of-event-sourcing-axon-framework-basic",
+  "url" : "/events/2024-09-30-the-beauty-of-event-sourcing-axon-framework-basic/",
+  "banner" : "/event-banners/2024-09-30-the-beauty-of-event-sourcing-axon-framework-basic.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/b/1/b/600_523802843.jpeg"
+}, {
+  "slug" : "2024-10-21-messaging-with-spring-active-mq-vs-rabbit-mq-cont",
+  "url" : "/events/2024-10-21-messaging-with-spring-active-mq-vs-rabbit-mq-cont/",
+  "banner" : "/event-banners/2024-10-21-messaging-with-spring-active-mq-vs-rabbit-mq-cont.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/c/1/a/2/600_524209570.jpeg"
+}, {
+  "slug" : "2024-11-11-everything-openapi-api-first-revisited-where-did",
+  "url" : "/events/2024-11-11-everything-openapi-api-first-revisited-where-did/",
+  "banner" : "/event-banners/2024-11-11-everything-openapi-api-first-revisited-where-did.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/3/1/6/f/600_524652655.jpeg"
+}, {
+  "slug" : "2025-01-27-how-to-optimize-jpa-the-sql-police-using-js-py-wa",
+  "url" : "/events/2025-01-27-how-to-optimize-jpa-the-sql-police-using-js-py-wa/",
+  "banner" : "/event-banners/2025-01-27-how-to-optimize-jpa-the-sql-police-using-js-py-wa.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/a/8/c/a/600_525943210.jpeg"
+}, {
+  "slug" : "2025-02-24-zero-downtime-monolith-decomposition-evil-perform",
+  "url" : "/events/2025-02-24-zero-downtime-monolith-decomposition-evil-perform/",
+  "banner" : "/event-banners/2025-02-24-zero-downtime-monolith-decomposition-evil-perform.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/3/2/9/600_526440809.jpeg"
+}, {
+  "slug" : "2025-03-17-from-zero-to-hero-keycloak-as-your-baas-trustwort",
+  "url" : "/events/2025-03-17-from-zero-to-hero-keycloak-as-your-baas-trustwort/",
+  "banner" : "/event-banners/2025-03-17-from-zero-to-hero-keycloak-as-your-baas-trustwort.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/3/5/a/1/600_526813729.jpeg"
+}, {
+  "slug" : "2025-04-07-truffle-meta-compilation-in-action-exploring-jvm",
+  "url" : "/events/2025-04-07-truffle-meta-compilation-in-action-exploring-jvm/",
+  "banner" : "/event-banners/2025-04-07-truffle-meta-compilation-in-action-exploring-jvm.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/6/2/7/7/600_527125207.jpeg"
+}, {
+  "slug" : "2025-05-05-jvmti-what-s-the-jvm-tool-interface-fun-with-flag",
+  "url" : "/events/2025-05-05-jvmti-what-s-the-jvm-tool-interface-fun-with-flag/",
+  "banner" : "/event-banners/2025-05-05-jvmti-what-s-the-jvm-tool-interface-fun-with-flag.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/4/b/0/0/600_527719200.jpeg"
+}, {
+  "slug" : "2025-05-19-vaadin-24-in-the-real-world-engineering-a-better",
+  "url" : "/events/2025-05-19-vaadin-24-in-the-real-world-engineering-a-better/",
+  "banner" : "/event-banners/2025-05-19-vaadin-24-in-the-real-world-engineering-a-better.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/e/4/b/c/600_527938556.jpeg"
+}, {
+  "slug" : "2025-06-02-openrewrite-in-a-nutshell-how-john-started-to-lik",
+  "url" : "/events/2025-06-02-openrewrite-in-a-nutshell-how-john-started-to-lik/",
+  "banner" : "/event-banners/2025-06-02-openrewrite-in-a-nutshell-how-john-started-to-lik.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/e/4/6/7/600_527938471.jpeg"
+}, {
+  "slug" : "2025-06-16-high-performance-spring-boot-3-on-aws-lambda",
+  "url" : "/events/2025-06-16-high-performance-spring-boot-3-on-aws-lambda/",
+  "banner" : "/event-banners/2025-06-16-high-performance-spring-boot-3-on-aws-lambda.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/4/b/f/5/600_528559445.jpeg"
+}, {
+  "slug" : "2025-09-22-from-0-hero-mastering-domain-driven-design-in-jav",
+  "url" : "/events/2025-09-22-from-0-hero-mastering-domain-driven-design-in-jav/",
+  "banner" : "/event-banners/2025-09-22-from-0-hero-mastering-domain-driven-design-in-jav.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/7/a/3/7/600_530311287.jpeg"
+}, {
+  "slug" : "2025-10-20-java-25-unleashed-graalvm25",
+  "url" : "/events/2025-10-20-java-25-unleashed-graalvm25/",
+  "banner" : "/event-banners/2025-10-20-java-25-unleashed-graalvm25.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/1/1/c/7/600_530824551.jpeg"
+}, {
+  "slug" : "2025-11-17-faster-jvm-applications-simon-ritter-pairing-with",
+  "url" : "/events/2025-11-17-faster-jvm-applications-simon-ritter-pairing-with/",
+  "banner" : "/event-banners/2025-11-17-faster-jvm-applications-simon-ritter-pairing-with.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/4/6/600_531360070.jpeg"
+}, {
+  "slug" : "2025-12-01-spring-ai-dajena-drinic-csi-observability-andreas",
+  "url" : "/events/2025-12-01-spring-ai-dajena-drinic-csi-observability-andreas/",
+  "banner" : "/event-banners/2025-12-01-spring-ai-dajena-drinic-csi-observability-andreas.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/7/f/9/8/600_531572664.jpeg"
+}, {
+  "slug" : "2026-01-19-multithreading-under-the-lens-own-your-domain-bef",
+  "url" : "/events/2026-01-19-multithreading-under-the-lens-own-your-domain-bef/",
+  "banner" : "/event-banners/2026-01-19-multithreading-under-the-lens-own-your-domain-bef.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/d/7/4/0/600_532315104.jpeg"
+}, {
+  "slug" : "2026-02-16-easy-java-job-scheduling-fullstack-in-a-native-im",
+  "url" : "/events/2026-02-16-easy-java-job-scheduling-fullstack-in-a-native-im/",
+  "banner" : "/event-banners/2026-02-16-easy-java-job-scheduling-fullstack-in-a-native-im.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/7/5/4/0/600_532770016.jpeg"
+}, {
+  "slug" : "2026-03-09-building-your-own-lock-ai-driven-development-meet",
+  "url" : "/events/2026-03-09-building-your-own-lock-ai-driven-development-meet/",
+  "banner" : "/event-banners/2026-03-09-building-your-own-lock-ai-driven-development-meet.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/9/b/f/e/600_533019934.jpeg"
+}, {
+  "slug" : "2026-04-07-webswing-webforj-in-der-praxis-here-we-go-again-j",
+  "url" : "/events/2026-04-07-webswing-webforj-in-der-praxis-here-we-go-again-j/",
+  "banner" : "/event-banners/2026-04-07-webswing-webforj-in-der-praxis-here-we-go-again-j.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/1/8/a/b/600_533586315.jpeg"
+}, {
+  "slug" : "2026-04-15-domain-driven-transformation-modularizing-and-mod",
+  "url" : "/events/2026-04-15-domain-driven-transformation-modularizing-and-mod/",
+  "banner" : "/event-banners/2026-04-15-domain-driven-transformation-modularizing-and-mod.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/b/8/9/c/600_533507260.jpeg"
+}, {
+  "slug" : "2026-04-29-openjdk-the-jcp-and-jugs-become-a-beyond-senior-e",
+  "url" : "/events/2026-04-29-openjdk-the-jcp-and-jugs-become-a-beyond-senior-e/",
+  "banner" : "/event-banners/2026-04-29-openjdk-the-jcp-and-jugs-become-a-beyond-senior-e.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/6/6/2/d/600_533966157.jpeg"
+}, {
+  "slug" : "2026-06-01-from-reactive-streams-virtual-threads-flows-armer",
+  "url" : "/events/2026-06-01-from-reactive-streams-virtual-threads-flows-armer/",
+  "banner" : "/event-banners/2026-06-01-from-reactive-streams-virtual-threads-flows-armer.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/a/7/7/b/600_534462875.jpeg"
+}, {
+  "slug" : "2026-06-15-unbreakable-by-design-heaps-of-trouble",
+  "url" : "/events/2026-06-15-unbreakable-by-design-heaps-of-trouble/",
+  "banner" : "/event-banners/2026-06-15-unbreakable-by-design-heaps-of-trouble.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/b/a/a/9/600_534467785.jpeg"
+}, {
+  "slug" : "2026-06-29-living-immutable-painless-java-records-zero-deps",
+  "url" : "/events/2026-06-29-living-immutable-painless-java-records-zero-deps/",
+  "banner" : "/event-banners/2026-06-29-living-immutable-painless-java-records-zero-deps.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/6/a/5/4/600_534927220.jpeg"
+}, {
+  "slug" : "2026-09-21-debugging-class-loading-with-gdb-be-a-better-sw-e",
+  "url" : "/events/2026-09-21-debugging-class-loading-with-gdb-be-a-better-sw-e/",
+  "banner" : "/event-banners/2026-09-21-debugging-class-loading-with-gdb-be-a-better-sw-e.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/7/6/1/4/600_536250228.jpeg"
+}, {
+  "slug" : "2026-10-19-event-driven-workflow-orchestration-functional-ja",
+  "url" : "/events/2026-10-19-event-driven-workflow-orchestration-functional-ja/",
+  "banner" : "/event-banners/2026-10-19-event-driven-workflow-orchestration-functional-ja.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/c/4/c/b/600_536690379.jpeg"
+}, {
+  "slug" : "2026-11-16-dev-career-in-the-ai-era-java-static-site-generat",
+  "url" : "/events/2026-11-16-dev-career-in-the-ai-era-java-static-site-generat/",
+  "banner" : "/event-banners/2026-11-16-dev-career-in-the-ai-era-java-static-site-generat.jpg",
+  "source" : "https://secure.meetupstatic.com/photos/event/c/6/e/f/600_537170927.jpeg"
+} ]
