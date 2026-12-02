@@ -79,24 +79,45 @@ layout: main
   <article class="max-w-2xl mx-auto mt-8 whitespace-pre-line leading-relaxed text-slate-700">{#insert /}</article>
 {/if}
 
-{#if !page.data.currentSpeakers.isEmpty}
-  <div class="max-w-2xl mx-auto mt-10">
-    <h2 class="text-xl font-bold text-slate-800 mb-4">Current Speakers</h2>
-    <div class="space-y-3">
-      {#for s in page.data.currentSpeakers}
-        {#companySpeakerCard s=s photo=cdi:companyView.speakerPhotos.get(s.slug) site=site /}
-      {/for}
-    </div>
+{#let talks=cdi:companyView.talks(page)}
+<div class="mt-10 grid gap-8 md:grid-cols-2 items-start">
+  {! Left: speakers (current + past) !}
+  <div>
+    {#if !page.data.currentSpeakers.isEmpty || !page.data.pastSpeakers.isEmpty}
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Speakers</h2>
+    {/if}
+    {#if !page.data.currentSpeakers.isEmpty}
+      <div class="space-y-3">
+        {#for s in page.data.currentSpeakers}
+          {#companySpeakerCard s=s photo=cdi:companyView.speakerPhotos.get(s.slug) site=site /}
+        {/for}
+      </div>
+    {/if}
+    {#if !page.data.pastSpeakers.isEmpty}
+      <h3 class="text-sm font-semibold uppercase tracking-wide text-slate-400 mt-6 mb-3">Past</h3>
+      <div class="space-y-3">
+        {#for s in page.data.pastSpeakers}
+          {#companySpeakerCard s=s photo=cdi:companyView.speakerPhotos.get(s.slug) site=site /}
+        {/for}
+      </div>
+    {/if}
   </div>
-{/if}
 
-{#if !page.data.pastSpeakers.isEmpty}
-  <div class="max-w-2xl mx-auto mt-10">
-    <h2 class="text-xl font-bold text-slate-800 mb-4">Past Speakers</h2>
-    <div class="space-y-3">
-      {#for s in page.data.pastSpeakers}
-        {#companySpeakerCard s=s photo=cdi:companyView.speakerPhotos.get(s.slug) site=site /}
-      {/for}
-    </div>
+  {! Right: talks, newest to oldest, each linking to its event !}
+  <div>
+    {#if !talks.isEmpty}
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Talks</h2>
+      <div class="space-y-3">
+        {#for t in talks}
+          <a href="{site.url(t.eventUrl)}" class="block border border-slate-200 rounded-lg p-4 hover:shadow-md transition">
+            <h3 class="font-semibold text-slate-900">{t.title}</h3>
+            <p class="text-sm text-slate-500 mt-1">
+              {t.dateDisplay}{#if t.speaker} &middot; {t.speaker}{/if}
+            </p>
+          </a>
+        {/for}
+      </div>
+    {/if}
   </div>
-{/if}
+</div>
+{/let}

@@ -1,6 +1,7 @@
 package wien.java;
 
 import io.quarkiverse.roq.frontmatter.runtime.model.DocumentPage;
+import io.quarkiverse.roq.frontmatter.runtime.model.Page;
 import io.quarkiverse.roq.frontmatter.runtime.model.RoqCollection;
 import io.quarkiverse.roq.frontmatter.runtime.model.Site;
 import io.quarkus.arc.Unremovable;
@@ -11,10 +12,14 @@ import jakarta.enterprise.inject.Instance;
 import jakarta.inject.Inject;
 import jakarta.inject.Named;
 
+import java.time.YearMonth;
+import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 
 /**
@@ -82,6 +87,83 @@ public class CompanyView {
             if (slug != null && photo != null) map.put(slug, photo);
         }
         return map;
+    }
+
+    /** A talk attributed to a company (for the company page's talks column). */
+    public record CompanyTalk(String title, String date, String dateDisplay, String eventUrl, String speaker) {
+    }
+
+    /**
+     * Talks given on behalf of a company, newest first. A talk carries no company link, so it is
+     * attributed via the speaker↔company employment window: for each of the company's current/past
+     * speakers, take their talks (from the speakers collection) that fall within the speaker's
+     * {@code dateRange}. Month-granularity (the front matter only exposes "MMM yyyy"), so a talk in
+     * the exact join-boundary month could be mis-attributed — accepted trade-off for staying
+     * in-memory (the exact day-level join lives only in the exporter/DB).
+     */
+    public List<CompanyTalk> talks(Page company) {
+        Map<String, JsonArray> bySlug = speakerTalksBySlug();
+        Map<String, CompanyTalk> byKey = new LinkedHashMap<>();
+        JsonObject data = company.data();
+        for (String grp : List.of("currentSpeakers", "pastSpeakers")) {
+            JsonArray arr = data.getJsonArray(grp);
+            if (arr == null) continue;
+            for (Object o : arr) {
+                if (!(o instanceof JsonObject s)) continue;
+                String slug = s.getString("slug");
+                if (slug == null) continue;
+                String[] window = window(s.getString("dateRange"));
+                JsonArray talks = bySlug.get(slug);
+                if (talks == null) continue;
+                for (Object to : talks) {
+                    if (!(to instanceof JsonObject t)) continue;
+                    String eventSlug = t.getString("eventSlug");
+                    if (eventSlug == null || eventSlug.length() < 10) continue;
+                    String date = eventSlug.substring(0, 10);
+                    String ym = date.substring(0, 7);
+                    if (window[0] != null && ym.compareTo(window[0]) < 0) continue;
+                    if (window[1] != null && ym.compareTo(window[1]) > 0) continue;
+                    byKey.putIfAbsent(eventSlug + "|" + t.getString("title"), new CompanyTalk(
+                            t.getString("title"), date, t.getString("dateDisplay"),
+                            "/events/" + eventSlug + "/", s.getString("name")));
+                }
+            }
+        }
+        List<CompanyTalk> list = new ArrayList<>(byKey.values());
+        list.sort(Comparator.comparing(CompanyTalk::date).reversed());
+        return list;
+    }
+
+    private Map<String, JsonArray> speakerTalksBySlug() {
+        Map<String, JsonArray> map = new HashMap<>();
+        RoqCollection speakers = site.get().collections().get("speakers");
+        if (speakers == null) return map;
+        for (DocumentPage page : speakers) {
+            String slug = page.data().getString("slug");
+            JsonArray talks = page.data().getJsonArray("talks");
+            if (slug != null && talks != null) map.put(slug, talks);
+        }
+        return map;
+    }
+
+    private static final DateTimeFormatter MONTH_YEAR =
+            DateTimeFormatter.ofPattern("MMM yyyy", Locale.ENGLISH);
+
+    /** "Apr 2012 - Present" -> {"2012-04", null}; "Jun 2024 - Dec 2024" -> {"2024-06","2024-12"}. */
+    private static String[] window(String dateRange) {
+        if (dateRange == null) return new String[]{null, null};
+        String[] parts = dateRange.split(" - ");
+        return new String[]{parts.length > 0 ? ym(parts[0]) : null, parts.length > 1 ? ym(parts[1]) : null};
+    }
+
+    private static String ym(String s) {
+        s = s.trim();
+        if (s.isEmpty() || s.equalsIgnoreCase("Present")) return null;
+        try {
+            return YearMonth.parse(s, MONTH_YEAR).toString();
+        } catch (Exception e) {
+            return null;
+        }
     }
 
     /** Speaker slug -> most recent talk date ("YYYY-MM-DD"), from the speakers collection. */
