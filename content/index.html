@@ -2,11 +2,12 @@
 title: Java Vienna
 description: Java Vienna - the monthly Java/JVM meetup in Vienna, Austria.
 layout: main
+hideTitleBar: true
 ---
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
 
 <div class="mb-8">
-  <img src="{site.url('/assets/java-vienna-logo.png')}" alt="public static final Meetup JAVA_VIENNA = new Meetup(&quot;Java&quot;, &quot;Vienna&quot;, &quot;Beer&quot;, &quot;Fun&quot;); // visit https://www.java.wien/" class="max-w-xl w-full">
+  <img src="{site.url('/assets/java-vienna-logo.png')}" alt="public static final Meetup JAVA_VIENNA = new Meetup(&quot;Java&quot;, &quot;Vienna&quot;, &quot;Beer&quot;, &quot;Fun&quot;); // visit https://www.java.wien/" class="w-full">
 </div>
 
 <h1 class="text-3xl font-bold text-slate-900 mb-4">Welcome to Java Vienna</h1>
@@ -18,24 +19,42 @@ layout: main
 
 {#if cdi:home.nextUpcoming}
 <h2 class="text-xl font-bold text-slate-800 mb-4">Next Upcoming Event</h2>
-<a href="{site.url(cdi:home.nextUpcoming.url)}" class="flex items-center justify-between gap-4 border border-sky-200 bg-sky-50 rounded-lg p-5 mb-10 hover:shadow-md transition">
-  <div class="min-w-0">
-    <h3 class="font-semibold text-slate-900">{cdi:home.nextUpcoming.title}</h3>
-    <p class="text-sm text-slate-500 mt-1">{cdi:home.nextUpcoming.dateDisplay}</p>
-  </div>
-  {#speakerFaces ev=cdi:home.nextUpcoming site=site /}
-</a>
+{#let ev=cdi:home.nextUpcoming}
+{#let d=cdi:dateBadge.parts(ev.dateDisplay)}
+<div class="flex items-stretch gap-4 mb-10">
+  {#if d}
+    <div class="flex-shrink-0 w-14 flex flex-col items-center justify-center text-center leading-none">
+      <span class="text-2xl font-bold text-slate-900">{d.day}</span>
+      <span class="text-xs font-semibold uppercase tracking-wide text-slate-500 mt-1">{d.month}</span>
+      <span class="text-xs text-slate-400 mt-0.5">{d.year}</span>
+    </div>
+  {/if}
+  <a href="{site.url(ev.url)}" class="flex-1 flex items-center justify-between gap-4 border border-sky-200 bg-sky-50 rounded-lg p-5 hover:shadow-md transition">
+    <h3 class="font-semibold text-slate-900 min-w-0">{ev.title}</h3>
+    {#speakerFaces ev=ev site=site /}
+  </a>
+</div>
+{/let}
+{/let}
 {/if}
 
 <h2 class="text-xl font-bold text-slate-800 mb-4">Recent Past Events</h2>
 <div class="space-y-4 mb-12">
   {#for ev in cdi:home.recentPast}
-    <a href="{site.url(ev.url)}" class="flex items-center justify-between gap-4 border border-slate-200 rounded-lg p-5 hover:shadow-md transition">
-      <div class="min-w-0">
-        <h3 class="font-semibold text-slate-900">{ev.title}</h3>
-        <p class="text-sm text-slate-500 mt-1">{ev.dateDisplay}</p>
-      </div>
-      {#speakerFaces ev=ev site=site /}
-    </a>
+    {#let d=cdi:dateBadge.parts(ev.dateDisplay)}
+    <div class="flex items-stretch gap-4">
+      {#if d}
+        <div class="flex-shrink-0 w-14 flex flex-col items-center justify-center text-center leading-none">
+          <span class="text-2xl font-bold text-slate-900">{d.day}</span>
+          <span class="text-xs font-semibold uppercase tracking-wide text-slate-500 mt-1">{d.month}</span>
+          <span class="text-xs text-slate-400 mt-0.5">{d.year}</span>
+        </div>
+      {/if}
+      <a href="{site.url(ev.url)}" class="flex-1 flex items-center justify-between gap-4 border border-slate-200 rounded-lg p-5 hover:shadow-md transition">
+        <h3 class="font-semibold text-slate-900 min-w-0">{ev.title}</h3>
+        {#speakerFaces ev=ev site=site /}
+      </a>
+    </div>
+    {/let}
   {/for}
 </div>
