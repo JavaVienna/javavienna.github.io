@@ -64,8 +64,8 @@ talks:
     bio: null
     hasBio: false
     photo: null
-    company: null
-    jobTitle: null
+    company: Posedio GmbH
+    jobTitle: Senior Software Engineer
     linkedinUrl: null
     twitter: null
     github: null

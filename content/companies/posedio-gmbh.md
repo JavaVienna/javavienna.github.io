@@ -9,7 +9,7 @@ hasLogo: true
 websiteUrl: https://posedio.com
 isCurrentSponsor: true
 wasSponsor: false
-totalTalks: 9
+totalTalks: 10
 hasDescription: false
 currentSpeakers:
 - speakerId: 2
@@ -25,6 +25,17 @@ currentSpeakers:
   linkedinUrl: https://www.linkedin.com/in/damjan-gjurovski-362b3a206/
   githubUrl: https://github.com/DamjanGjurovski
   talkCount: 5
+- speakerId: 123
+  slug: lukas-berger
+  url: /speakers/lukas-berger/
+  name: Lukas Berger
+  jobTitle: Senior Software Engineer Team Lead
+  dateRange: Jun 2025 - Present
+  bio: null
+  hasBio: false
+  linkedinUrl: null
+  githubUrl: null
+  talkCount: 1
 - speakerId: 40
   slug: onur-kasimlar
   url: /speakers/onur-kasimlar/
@@ -47,7 +58,18 @@ currentSpeakers:
   linkedinUrl: https://www.linkedin.com/in/philipp-seifert-kehrer-645833182/
   githubUrl: https://github.com/original-flipster69
   talkCount: 3
-pastSpeakers: []
+pastSpeakers:
+- speakerId: 123
+  slug: lukas-berger
+  url: /speakers/lukas-berger/
+  name: Lukas Berger
+  jobTitle: Senior Software Engineer
+  dateRange: Jun 2024 - May 2025
+  bio: null
+  hasBio: false
+  linkedinUrl: null
+  githubUrl: null
+  talkCount: 1
 ---
 
 

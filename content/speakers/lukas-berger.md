@@ -5,8 +5,8 @@ title: Lukas Berger
 name: Lukas Berger
 slug: lukas-berger
 photo: null
-company: null
-jobTitle: null
+company: Posedio GmbH
+jobTitle: Senior Software Engineer Team Lead
 talkCount: 1
 linkedinUrl: null
 twitter: null
@@ -23,7 +23,13 @@ talks:
   dateMonth: NOV
   dateYear: 2024
   durationMinutes: 45
-career: []
+career:
+- company: Posedio GmbH
+  jobTitle: Senior Software Engineer Team Lead
+  period: 2025 – present
+- company: Posedio GmbH
+  jobTitle: Senior Software Engineer
+  period: 2024 – 2025
 ---
 
 
