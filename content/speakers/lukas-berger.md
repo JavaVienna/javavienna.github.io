@@ -4,11 +4,11 @@ id: 123
 title: Lukas Berger
 name: Lukas Berger
 slug: lukas-berger
-photo: null
-company: null
-jobTitle: null
+photo: /img/e221f4bf-c64a-4d5f-a694-b4392a80265f.jpg
+company: Posedio GmbH
+jobTitle: Senior Software Engineer Team Lead
 talkCount: 1
-linkedinUrl: null
+linkedinUrl: https://www.linkedin.com/in/lukas-berger-4ab990214/
 twitter: null
 github: null
 website: null
@@ -23,7 +23,13 @@ talks:
   dateMonth: NOV
   dateYear: 2024
   durationMinutes: 45
-career: []
+career:
+- company: Posedio GmbH
+  jobTitle: Senior Software Engineer Team Lead
+  period: 2025 – present
+- company: Posedio GmbH
+  jobTitle: Senior Software Engineer
+  period: 2024 – 2025
 ---
 
 
