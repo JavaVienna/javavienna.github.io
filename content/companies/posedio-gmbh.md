@@ -33,7 +33,7 @@ currentSpeakers:
   dateRange: Jun 2025 - Present
   bio: null
   hasBio: false
-  linkedinUrl: null
+  linkedinUrl: https://www.linkedin.com/in/lukas-berger-4ab990214/
   githubUrl: null
   talkCount: 1
 - speakerId: 40
@@ -67,7 +67,7 @@ pastSpeakers:
   dateRange: Jun 2024 - May 2025
   bio: null
   hasBio: false
-  linkedinUrl: null
+  linkedinUrl: https://www.linkedin.com/in/lukas-berger-4ab990214/
   githubUrl: null
   talkCount: 1
 ---

@@ -63,10 +63,10 @@ talks:
     slug: lukas-berger
     bio: null
     hasBio: false
-    photo: null
+    photo: /img/e221f4bf-c64a-4d5f-a694-b4392a80265f.jpg
     company: Posedio GmbH
     jobTitle: Senior Software Engineer
-    linkedinUrl: null
+    linkedinUrl: https://www.linkedin.com/in/lukas-berger-4ab990214/
     twitter: null
     github: null
     website: null
