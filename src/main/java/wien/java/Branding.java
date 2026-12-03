@@ -48,7 +48,7 @@ public class Branding {
      * on only for sponsors; speaker: on), {@code true}/{@code false} = force the branded header on/off.
      */
     public record CompanyBrand(String icon, String banner, String bannerAlt, String linkedinUrl,
-                               Boolean enableBranding) {
+                               String jobsUrl, Boolean enableBranding) {
     }
 
     public record Slide(String src, String alt) {
@@ -75,6 +75,7 @@ public class Branding {
                     d.getString("banner"),
                     d.getString("bannerAlt"),
                     d.getString("linkedinUrl"),
+                    d.getString("jobsUrl"),
                     d.getBoolean("enableBranding")));
         }
         return map;

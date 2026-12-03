@@ -41,6 +41,9 @@ layout: main
         {#if brand.linkedinUrl}
           <a href="{brand.linkedinUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">LinkedIn</a>
         {/if}
+        {#if brand.jobsUrl}
+          <a href="{brand.jobsUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Careers</a>
+        {/if}
       </div>
     </div>
   </div>
@@ -69,6 +72,9 @@ layout: main
       {/if}
       {#if brand && brand.linkedinUrl}
         <a href="{brand.linkedinUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">LinkedIn</a>
+      {/if}
+      {#if brand && brand.jobsUrl}
+        <a href="{brand.jobsUrl}" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Careers</a>
       {/if}
     </div>
   </div>
