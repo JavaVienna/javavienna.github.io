@@ -76,6 +76,17 @@ public class CompanyView {
         return site.get().collections().get("companies");
     }
 
+    /** Company display name -> slug, to link an event's sponsors to their company page. */
+    public Map<String, String> getCompanySlugByName() {
+        Map<String, String> map = new HashMap<>();
+        for (DocumentPage page : companies()) {
+            String name = page.data().getString("name");
+            String slug = page.data().getString("slug");
+            if (name != null && slug != null) map.put(name, slug);
+        }
+        return map;
+    }
+
     /** Speaker slug -> photo path, from the speakers collection (for company speaker cards). */
     public Map<String, String> getSpeakerPhotos() {
         Map<String, String> map = new HashMap<>();

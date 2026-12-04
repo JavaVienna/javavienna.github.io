@@ -14,8 +14,18 @@
 </head>
 <body class="bg-white text-slate-800 antialiased">
 <div class="flex min-h-screen">
-  <!-- Sidebar -->
-  <aside class="w-64 shrink-0 border-r border-slate-200 bg-slate-50 hidden md:flex md:flex-col">
+  <!-- Mobile nav: CSS-only off-canvas sidebar driven by a checkbox (no JS). The checkbox is a
+       previous sibling of the sidebar/backdrop so Tailwind's peer-checked: can toggle them.
+       The hamburger that flips it lives in the in-flow mobile top bar below (a label reaches
+       the checkbox by id from anywhere). -->
+  <input type="checkbox" id="navToggle" class="peer hidden">
+  <label for="navToggle" aria-hidden="true"
+         class="md:hidden hidden peer-checked:block fixed inset-0 z-20 bg-black/30"></label>
+
+  <!-- Sidebar: off-canvas on mobile (slides in when the checkbox is checked), static on md+ -->
+  <aside class="fixed inset-y-0 left-0 z-30 w-64 shrink-0 border-r border-slate-200 bg-slate-50 flex flex-col
+               -translate-x-full transition-transform peer-checked:translate-x-0
+               md:static md:translate-x-0 md:flex">
     <div class="px-6 py-5 border-b border-slate-200">
       <a href="{site.url('/')}" class="text-lg font-semibold text-slate-900">Java Vienna Portal</a>
     </div>
@@ -44,10 +54,15 @@
   <div class="flex-1 flex min-w-0">
     <!-- Main -->
     <div class="flex flex-col min-w-0 w-full max-w-4xl">
+      <!-- Mobile top bar: hamburger that toggles the off-canvas sidebar (hidden on md+). -->
+      <div class="md:hidden h-14 flex items-center gap-3 border-b border-slate-200 px-4">
+        <label for="navToggle" aria-label="Open navigation"
+               class="h-10 w-10 -ml-1 flex items-center justify-center rounded-md text-xl text-slate-700 hover:bg-slate-100">&#9776;</label>
+        <a href="{site.url('/')}" class="text-slate-900 font-semibold">Java Vienna</a>
+      </div>
       {#if !(page.data.containsKey('slug') && cdi:branding.brandedSlugs.contains(page.data.getString('slug'))) && !(page.data.containsKey('hideTitleBar') && page.data.getBoolean('hideTitleBar'))}
-        {! Branded detail pages (company/speaker) and pages with hideTitleBar (home) drop this title bar. !}
-        <header class="h-14 flex items-center gap-3 border-b border-slate-200 px-6">
-          <span class="md:hidden text-slate-500">&#9776;</span>
+        {! Branded detail pages (company/speaker) and pages with hideTitleBar (home) drop this title bar (desktop only). !}
+        <header class="hidden md:flex h-14 items-center gap-3 border-b border-slate-200 px-6">
           <span class="text-slate-700 font-medium">{#if page.title}{page.title}{#else}{site.title}{/if}</span>
         </header>
       {/if}
