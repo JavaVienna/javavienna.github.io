@@ -22,12 +22,24 @@
     "hasTalks" : false,
     "speakers" : [ ]
   }, {
-    "title" : "January Meetup",
+    "title" : "\"Java 28 - Better Language, APIs, and Runtime\" + \"Operaton (Camunda Fork)\"",
     "dateDisplay" : "Jan 18, 2027 at 18:00",
-    "url" : "/events/2027-01-18-january-meetup/",
-    "talkCount" : 0,
-    "hasTalks" : false,
-    "speakers" : [ ]
+    "url" : "/events/2027-01-18-java-28-better-language-apis-and-runtime-operaton/",
+    "talkCount" : 2,
+    "hasTalks" : true,
+    "speakers" : [ {
+      "name" : "Nicolai Parlog",
+      "slug" : "nicolai-parlog",
+      "photo" : "/img/563b6e1e-1ff7-4360-938a-3dec5c5eea9f.jpg"
+    }, {
+      "name" : "Christoph Hagelkruys",
+      "slug" : "christoph-hagelkruys",
+      "photo" : "/img/ab00b36d-41ca-4e44-bfb3-895c05c6d232.jpg"
+    }, {
+      "name" : "Tim Zöller",
+      "slug" : "tim-zoller",
+      "photo" : "/img/d0b855ad-5970-4e1e-84a4-266c38d8278b.jpg"
+    } ]
   } ]
 }, {
   "year" : 2026,

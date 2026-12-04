@@ -8,7 +8,7 @@ startDateTime: 2026-12-03T17:00Z
 year: 2026
 venueType: null
 meetupUrl: https://www.meetup.com/java-vienna/events/316166142
-isUpcoming: true
+isUpcoming: false
 hasDescription: true
 talks:
 - id: 167

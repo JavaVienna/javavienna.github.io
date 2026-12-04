@@ -279,6 +279,14 @@
   "jobTitle" : null,
   "talkCount" : 1
 }, {
+  "name" : "Christoph Hagelkruys",
+  "slug" : "christoph-hagelkruys",
+  "url" : "/speakers/christoph-hagelkruys/",
+  "photo" : "/img/ab00b36d-41ca-4e44-bfb3-895c05c6d232.jpg",
+  "company" : null,
+  "jobTitle" : null,
+  "talkCount" : 1
+}, {
   "name" : "Christoph Kober",
   "slug" : "christoph-kober",
   "url" : "/speakers/christoph-kober/",
@@ -711,6 +719,14 @@
   "jobTitle" : "Team Lead",
   "talkCount" : 1
 }, {
+  "name" : "Nicolai Parlog",
+  "slug" : "nicolai-parlog",
+  "url" : "/speakers/nicolai-parlog/",
+  "photo" : "/img/563b6e1e-1ff7-4360-938a-3dec5c5eea9f.jpg",
+  "company" : null,
+  "jobTitle" : null,
+  "talkCount" : 1
+}, {
   "name" : "Nicolas Fränkel",
   "slug" : "nicolas-frankel",
   "url" : "/speakers/nicolas-frankel/",
@@ -939,6 +955,14 @@
   "slug" : "thorben-janssen",
   "url" : "/speakers/thorben-janssen/",
   "photo" : "/img/04622db8-d9ec-45ba-8083-5657a679071e.jpg",
+  "company" : null,
+  "jobTitle" : null,
+  "talkCount" : 1
+}, {
+  "name" : "Tim Zöller",
+  "slug" : "tim-zoller",
+  "url" : "/speakers/tim-zoller/",
+  "photo" : "/img/d0b855ad-5970-4e1e-84a4-266c38d8278b.jpg",
   "company" : null,
   "jobTitle" : null,
   "talkCount" : 1

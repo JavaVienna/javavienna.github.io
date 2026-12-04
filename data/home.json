@@ -1,5 +1,20 @@
 {
   "recentPast" : [ {
+    "title" : "\"TornadoVM: GPU Accelerated Java\" +\"Drive your UI with AI\"",
+    "dateDisplay" : "Dec 3, 2026 at 18:00",
+    "url" : "/events/2026-12-03-tornadovm-gpu-accelerated-java-drive-your-ui-with/",
+    "talkCount" : 2,
+    "hasTalks" : true,
+    "speakers" : [ {
+      "name" : "Christos Kotselidis",
+      "slug" : "christos-kotselidis",
+      "photo" : "/img/7876cbf6-eedb-4fa3-815b-dd7447fb9b46.jpg"
+    }, {
+      "name" : "Sebastian Kühnau",
+      "slug" : "sebastian-kuhnau",
+      "photo" : "/img/e7e975b6-fb5d-4e4a-9d23-dd37a52cae1b.jpg"
+    } ]
+  }, {
     "title" : "\"Dev Career in the AI Era\" + \"Java Static Site Generation\"",
     "dateDisplay" : "Nov 16, 2026 at 18:00",
     "url" : "/events/2026-11-16-dev-career-in-the-ai-era-java-static-site-generat/",
@@ -29,36 +44,25 @@
       "slug" : "dominik-dorn",
       "photo" : "/img/3a2da3d3-257a-4f78-b5da-156bd4b7acc4.jpg"
     } ]
-  }, {
-    "title" : "\"Debugging Class Loading with GDB\" + \"Be a better SW-Eng with AI\"",
-    "dateDisplay" : "Sep 21, 2026 at 18:00",
-    "url" : "/events/2026-09-21-debugging-class-loading-with-gdb-be-a-better-sw-e/",
-    "talkCount" : 2,
-    "hasTalks" : true,
-    "speakers" : [ {
-      "name" : "Marco Sussitz",
-      "slug" : "marco-sussitz",
-      "photo" : "/img/b1ce8919-5ea9-43ee-afb3-073bbc2c2828.jpg"
-    }, {
-      "name" : "Elias Erkinger",
-      "slug" : "elias-erkinger",
-      "photo" : "/img/3daddde1-3e8c-4949-9f31-bf03519beb05.jpg"
-    } ]
   } ],
   "nextUpcoming" : {
-    "title" : "\"TornadoVM: GPU Accelerated Java\" +\"Drive your UI with AI\"",
-    "dateDisplay" : "Dec 3, 2026 at 18:00",
-    "url" : "/events/2026-12-03-tornadovm-gpu-accelerated-java-drive-your-ui-with/",
+    "title" : "\"Java 28 - Better Language, APIs, and Runtime\" + \"Operaton (Camunda Fork)\"",
+    "dateDisplay" : "Jan 18, 2027 at 18:00",
+    "url" : "/events/2027-01-18-java-28-better-language-apis-and-runtime-operaton/",
     "talkCount" : 2,
     "hasTalks" : true,
     "speakers" : [ {
-      "name" : "Christos Kotselidis",
-      "slug" : "christos-kotselidis",
-      "photo" : "/img/7876cbf6-eedb-4fa3-815b-dd7447fb9b46.jpg"
+      "name" : "Nicolai Parlog",
+      "slug" : "nicolai-parlog",
+      "photo" : "/img/563b6e1e-1ff7-4360-938a-3dec5c5eea9f.jpg"
     }, {
-      "name" : "Sebastian Kühnau",
-      "slug" : "sebastian-kuhnau",
-      "photo" : "/img/e7e975b6-fb5d-4e4a-9d23-dd37a52cae1b.jpg"
+      "name" : "Christoph Hagelkruys",
+      "slug" : "christoph-hagelkruys",
+      "photo" : "/img/ab00b36d-41ca-4e44-bfb3-895c05c6d232.jpg"
+    }, {
+      "name" : "Tim Zöller",
+      "slug" : "tim-zoller",
+      "photo" : "/img/d0b855ad-5970-4e1e-84a4-266c38d8278b.jpg"
     } ]
   }
 }
